@@ -31,6 +31,7 @@ Se você acabou de assinar o BSTI, siga a sequência abaixo. Leva menos de
 - [Aceitar pagamento com PIX](./pdv-e-vendas/pagamento-com-pix)
 - [Parcelar uma venda](./pdv-e-vendas/vendas-parceladas)
 - [Criar um orçamento](./pdv-e-vendas/orcamentos-e-cotacoes)
+- [Imprimir cupom não fiscal](./pdv-e-vendas/cupom-nao-fiscal)
 
 ### Controlar o financeiro
 - [Ver o que os clientes me devem](./financeiro/contas-a-receber)
@@ -44,10 +45,16 @@ Se você acabou de assinar o BSTI, siga a sequência abaixo. Leva menos de
 - [Corrigir uma diferença de estoque](./estoque-e-compras/ajuste-manual)
 - [Configurar alertas de estoque mínimo](./estoque-e-compras/estoque-minimo-e-alertas)
 
+### Registrar trocas e devoluções
+- [Fazer uma devolução](./trocas-e-devolucoes/como-fazer-uma-devolucao)
+- [Entender as formas de ressarcimento](./trocas-e-devolucoes/formas-de-ressarcimento)
+- [Usar crédito na loja](./trocas-e-devolucoes/credito-na-loja)
+
 ### Analisar resultados
 - [Ver se o negócio está dando lucro](./relatorios/dre-gerencial)
 - [Descobrir quais produtos mais vendem](./relatorios/curva-abc-produtos)
 - [Identificar os melhores clientes](./relatorios/curva-abc-clientes)
+- [Acompanhar o programa de fidelidade](./relatorios/relatorio-de-fidelidade)
 
 ---
 
@@ -57,12 +64,13 @@ Se você acabou de assinar o BSTI, siga a sequência abaixo. Leva menos de
 |---|---|
 | [Primeiros Passos](./primeiros-passos/o-que-e-o-bsti) | Configuração inicial e primeiras operações |
 | [Cadastros](./cadastros/produtos-e-servicos) | Produtos, clientes, fornecedores e categorias |
-| [PDV e Vendas](./pdv-e-vendas/fazendo-uma-venda) | Vendas, pagamentos, orçamentos |
+| [PDV e Vendas](./pdv-e-vendas/fazendo-uma-venda) | Vendas, pagamentos, orçamentos e cupom |
 | [Financeiro](./financeiro/contas-a-receber) | Contas a receber, a pagar, caixa e bancos |
 | [Estoque e Compras](./estoque-e-compras/acompanhando-o-estoque) | Controle de estoque e pedidos de compra |
 | [Tabelas de Preço](./tabelas-de-preco/criando-tabelas) | Preços diferenciados por cliente |
-| [Relatórios](./relatorios/dre-gerencial) | DRE e Curva ABC |
+| [Relatórios](./relatorios/dre-gerencial) | DRE, Curva ABC e Fidelidade |
 | [Programa de Fidelidade](./programa-de-fidelidade/programa-de-fidelidade.md) | Acúmulo e resgate de pontos |
+| [Trocas e Devoluções](./trocas-e-devolucoes/como-fazer-uma-devolucao) | Devoluções, ressarcimento e crédito na loja |
 | [Configurações](./configuracoes/usuarios-e-permissoes) | Usuários, permissões e parâmetros |
 
 ---
