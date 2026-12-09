@@ -36,20 +36,20 @@ segmento.
 
 ### No PDV
 
-Ao confirmar uma venda, o sistema oferece automaticamente a opção de
-imprimir o cupom. Uma janela de confirmação é exibida com o resumo
-da venda — clique em **Imprimir Cupom** para abrir a janela de impressão
-do navegador.
+Ao finalizar uma venda, o sistema abre a janela **Venda #X finalizada**.
+Clique em **🖨 Imprimir cupom** para abrir a janela de impressão do
+navegador. Na mesma janela você também pode enviar o resumo da venda
+pelo WhatsApp do cliente.
 
-Se não quiser imprimir, clique em **Fechar** e o sistema fica pronto
-para a próxima venda.
+Se não quiser imprimir, pressione **Enter** (ou clique em **Nova venda**)
+e o PDV fica pronto para a próxima venda. Veja todos os detalhes em
+[Depois de finalizar a venda](./depois-de-finalizar-a-venda).
 
 ### Na tela de Vendas
 
-Ao finalizar um pedido de venda, o botão **Imprimir Cupom** aparece
-na confirmação. Você também pode reimprimir o cupom de qualquer venda
-finalizada acessando os detalhes do pedido na lista de Vendas e clicando
-em **Imprimir Cupom**.
+Em qualquer venda finalizada, abra os detalhes do pedido na lista de
+Vendas e clique em **🖨 Imprimir Cupom**. O botão **Enviar no WhatsApp**
+fica ao lado.
 
 ---
 
@@ -57,17 +57,25 @@ em **Imprimir Cupom**.
 
 O cupom impresso contém:
 
-- Nome e dados da sua empresa (configurados em Admin → Minha Empresa)
-- Data e hora da venda
+- Nome da sua empresa (configurado em Admin → Minha Empresa)
+- Data e hora em que a venda foi finalizada
 - Número do pedido
-- Nome do cliente (quando identificado)
-- Lista de itens com quantidade, descrição e valor unitário
-- Subtotal por item
+- Nome do cliente (ou "Consumidor", quando não identificado)
+- Lista de itens com descrição, quantidade e valor total do item
+- Subtotal da venda
 - Descontos aplicados (quando houver)
 - **Total da venda**
 - Forma(s) de pagamento utilizadas
 - Troco (quando pago em dinheiro)
-- Rodapé: *"Este documento não possui valor fiscal"*
+- Aviso *"Documento sem validade fiscal"*
+
+:::info Data e hora da venda, não da impressão
+
+O cupom sempre mostra a data e a hora em que a venda foi finalizada.
+Se você reimprimir uma venda de ontem, o cupom continua com a data e a
+hora de ontem.
+
+:::
 
 ---
 
@@ -105,9 +113,10 @@ Para reimprimir o cupom de uma venda já finalizada:
 1. Acesse **Vendas** no menu superior
 2. Localize o pedido na lista
 3. Clique no pedido para abrir os detalhes
-4. Clique em **Imprimir Cupom**
+4. Clique em **🖨 Imprimir Cupom**
 
-Você pode reimprimir quantas vezes precisar — sem limite.
+Você pode reimprimir quantas vezes precisar — sem limite. Se o cliente
+preferir receber no celular, clique em **Enviar no WhatsApp**.
 
 ---
 

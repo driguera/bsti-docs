@@ -32,6 +32,7 @@ Se você acabou de assinar o BSTI, siga a sequência abaixo. Leva menos de
 - [Parcelar uma venda](./pdv-e-vendas/vendas-parceladas)
 - [Criar um orçamento](./pdv-e-vendas/orcamentos-e-cotacoes)
 - [Imprimir cupom não fiscal](./pdv-e-vendas/cupom-nao-fiscal)
+- [Enviar o cupom pelo WhatsApp](./pdv-e-vendas/depois-de-finalizar-a-venda)
 
 ### Controlar o financeiro
 - [Ver o que os clientes me devem](./financeiro/contas-a-receber)

@@ -36,8 +36,8 @@ seu banco que o valor foi recebido antes de confirmar a venda no sistema.
 
 Antes de usar o PIX nas vendas, cadastre a chave PIX da sua empresa.
 
-1. No menu superior, acesse **Admin → Minha Empresa**
-2. Localize o campo **Chave PIX**
+1. No menu superior, acesse **Admin → Parâmetros**
+2. Localize a área **PIX** e o campo da chave
 3. Informe sua chave: CPF, CNPJ, e-mail, telefone ou chave aleatória
 4. Clique em **Salvar**
 
@@ -56,13 +56,23 @@ que a chave seja informada.
 ## Recebendo pelo PIX no PDV
 
 1. Adicione os produtos normalmente na tela do PDV
-2. Clique em **Finalizar Venda**
-3. Na tela de pagamento, selecione **PIX**
-4. O QR Code é gerado automaticamente com o valor da venda
+2. Em **Forma**, selecione **PIX**, informe o valor e clique em **+ Adicionar**
+3. Clique em **Finalizar**
+4. A janela **Cobrança PIX** abre com o QR Code e o valor em PIX
 5. Mostre o QR Code para o cliente escanear com o celular
-6. Aguarde o cliente confirmar o pagamento no aplicativo do banco
-7. Verifique o recebimento no **seu** aplicativo bancário
-8. Clique em **Confirmar Venda**
+6. Verifique o recebimento no **seu** aplicativo bancário
+7. Clique em **Fechar** no QR Code
+8. A janela **Venda finalizada** abre para você imprimir o cupom, enviar
+   no WhatsApp ou iniciar uma nova venda. Saiba mais em
+   [Depois de finalizar a venda](./depois-de-finalizar-a-venda)
+
+:::warning A venda é registrada antes do pagamento
+
+No PDV, a venda é gravada no momento em que você clica em **Finalizar**,
+antes de o cliente pagar. Se o PIX não cair, cancele a venda em
+**Vendas** para devolver os itens ao estoque.
+
+:::
 
 ---
 
@@ -96,8 +106,8 @@ escanear diretamente pelo balcão. Se preferir, você pode:
 
 Após o cliente escanear e confirmar o pagamento no aplicativo, você
 receberá uma notificação no **seu aplicativo bancário**. Só após
-confirmar essa notificação é que você deve clicar em **Confirmar Venda**
-no sistema.
+confirmar essa notificação é que você deve fechar o QR Code e liberar
+o cliente.
 
 **Nunca confirme a venda sem verificar o recebimento no banco.** O BSTI
 não tem acesso à sua conta bancária e não consegue fazer essa verificação
@@ -118,8 +128,8 @@ automaticamente.
 ## Dúvidas frequentes
 
 **O sistema confirma o PIX automaticamente?**
-Não. A confirmação é sempre manual — você precisa verificar no seu
-banco e clicar em Confirmar.
+Não. A conferência é sempre manual — você precisa verificar no seu
+banco antes de liberar o cliente.
 
 **Posso usar qualquer chave PIX?**
 Sim. CPF, CNPJ, e-mail, telefone ou chave aleatória — todas funcionam.

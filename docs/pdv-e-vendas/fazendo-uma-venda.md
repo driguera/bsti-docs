@@ -76,17 +76,20 @@ O subtotal de cada linha e o total geral são atualizados automaticamente.
 
 ### Finalizando a venda
 
-Com todos os produtos adicionados, clique em **Finalizar Venda**. A tela
-de pagamento é exibida com o valor total da compra.
+Com todos os produtos adicionados, informe o pagamento no painel ao
+lado: escolha a **Forma**, confira o **Valor** e clique em **+ Adicionar**.
+Depois clique em **Finalizar**.
 
-Selecione a forma de pagamento, confirme os valores e clique em
-**Confirmar Venda**.
-
-Após a confirmação, o sistema:
+Ao finalizar, o sistema:
 - Registra a venda com data, hora e usuário
 - Deduz as quantidades do estoque automaticamente
 - Lança a movimentação no caixa
 - Gera conta a receber (se for a prazo)
+
+Em seguida abre a janela **Venda #X finalizada**, onde você imprime o
+cupom, envia o resumo pelo WhatsApp do cliente ou inicia a próxima venda
+com **Enter**. Veja em
+[Depois de finalizar a venda](./depois-de-finalizar-a-venda).
 
 ---
 
