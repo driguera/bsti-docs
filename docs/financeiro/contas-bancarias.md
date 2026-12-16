@@ -5,182 +5,108 @@ sidebar_position: 4
 
 # Contas bancárias
 
-O módulo de contas bancárias permite registrar e acompanhar o saldo de
-cada conta que você tem no banco — corrente, poupança, conta de pagamento
-digital. Assim como o caixa controla o dinheiro físico, as contas bancárias
-controlam os valores que estão em conta, separando claramente as duas
-origens de recursos.
+Cadastre as contas do banco que o seu negócio usa. Elas são o destino dos
+pagamentos em PIX, cartão e cheque, e das baixas feitas pelo banco. O
+**Extrato Bancário** mostra tudo o que entrou e saiu de cada conta, com
+saldo.
 
 ---
 
-## Acessando as contas bancárias
+## Cadastrando uma conta
 
-No menu superior, clique em **Financeiro** e depois em **Contas Bancárias**.
+1. No menu, clique em **Financeiro → Contas Bancárias**
+2. Clique em **+ Nova Conta**
+3. Preencha os campos e clique em **Salvar**
 
----
+| Campo | Observação |
+|---|---|
+| **Banco** * | Ex: Banco do Brasil, Nubank, Inter |
+| **Agência** * e **Conta** * | Número da agência e da conta |
+| **Dígito** | Dígito da conta, se houver |
+| **Tipo de Conta** * | **Corrente**, **Poupança** ou **Pagamento** |
+| **Titular** * e **CPF/CNPJ** * | Dono da conta |
+| **Chave PIX** e **Tipo da Chave** | Opcional. Se informar a chave, escolha o tipo (CPF, CNPJ, E-mail, Celular ou Aleatória) |
+| **Ativo** | Só contas ativas aparecem para escolha nas vendas, compras e baixas |
 
-## Cadastrando uma conta bancária
+Cadastre uma conta para cada banco que você usa no negócio.
 
-1. Clique em **+ Nova Conta**
-2. Informe o **nome da conta** (ex: "Nubank PJ", "Bradesco Corrente",
-   "Caixa Econômica PJ")
-3. Informe o **saldo inicial** — o saldo atual da conta no momento
-   do cadastro
-4. Clique em **Salvar**
-
-Você pode cadastrar quantas contas precisar — uma para cada banco ou
-conta que utiliza no negócio.
-
-:::tip Nome da conta
-
-Use um nome que identifique rapidamente o banco e o tipo de conta.
-"Conta 1" e "Conta 2" não dizem nada — "Inter PJ" e "Bradesco Corrente"
-são muito mais úteis no dia a dia.
-
+:::info A chave PIX do QR Code fica em Parâmetros
+A chave informada aqui é só para registro. A chave usada para gerar o QR
+Code do PIX no PDV e em Contas a Receber é a de **Admin → Parâmetros**.
+Veja [Pagamento com PIX](../pdv-e-vendas/pagamento-com-pix).
 :::
 
----
-
-## Registrando movimentações
-
-As movimentações nas contas bancárias são sempre **lançamentos manuais** —
-o sistema não se integra com os bancos automaticamente.
-
-### Entrada (crédito na conta)
-
-Use quando você receber um valor diretamente na conta bancária:
-- PIX recebido de cliente
-- Transferência recebida
-- Depósito de dinheiro do caixa físico na conta
-- Aporte de capital
-
-1. Selecione a conta bancária
-2. Clique em **+ Novo Lançamento**
-3. Selecione o tipo **Entrada**
-4. Informe a descrição, valor e data
-5. Clique em **Salvar**
-
----
-
-### Saída (débito na conta)
-
-Use quando você pagar algo diretamente pela conta bancária:
-- Pagamento de fornecedor por transferência ou PIX
-- Pagamento de boleto
-- Impostos e taxas debitados automaticamente
-- Retirada para o caixa físico
-
-1. Selecione a conta bancária
-2. Clique em **+ Novo Lançamento**
-3. Selecione o tipo **Saída**
-4. Informe a descrição, valor e data
-5. Clique em **Salvar**
-
----
-
-## Transferência entre contas
-
-Quando você transfere dinheiro de uma conta bancária para outra — ou
-do caixa para a conta bancária — registre como **duas operações**:
-
-**Exemplo — Depósito do caixa físico no banco:**
-1. Caixa: lançamento de **Saída** — "Depósito no Bradesco Corrente" — R$ 1.000,00
-2. Bradesco Corrente: lançamento de **Entrada** — "Depósito do caixa" — R$ 1.000,00
-
-**Exemplo — Transferência entre contas bancárias:**
-1. Conta de origem: lançamento de **Saída** — "Transferência para Nubank PJ" — R$ 500,00
-2. Conta de destino: lançamento de **Entrada** — "Transferência do Bradesco" — R$ 500,00
-
-Esse duplo lançamento mantém o saldo correto em cada conta.
-
----
-
-## Acompanhando o saldo
-
-O saldo de cada conta é calculado como:
-
-```
-Saldo atual = Saldo inicial + Entradas − Saídas
-```
-
-O saldo é exibido em destaque na tela de cada conta e atualizado a
-cada novo lançamento.
-
----
-
-## Conciliação bancária
-
-A conciliação é o processo de comparar os lançamentos do sistema com
-o extrato real do banco para garantir que nenhuma movimentação foi
-esquecida ou duplicada.
-
-**Como fazer:**
-
-1. Acesse a conta bancária no sistema
-2. Filtre os lançamentos pelo período do extrato
-3. Compare item a item com o extrato do banco
-4. Lance os itens que aparecem no extrato mas não estão no sistema
-5. Investigue qualquer diferença de valor
-
-Faça a conciliação mensalmente no mínimo — semanalmente se o volume
-de movimentações for alto.
-
-:::tip Extrato do banco como referência
-
-O extrato bancário nunca mente — qualquer diferença entre o sistema
-e o extrato precisa ser investigada e ajustada. Não "force" os números
-para bater sem entender a causa da diferença.
-
+:::info Não há saldo inicial
+A conta começa sem saldo. O Extrato Bancário soma só o que foi lançado
+pelo sistema a partir do cadastro. Ele não substitui o extrato do banco.
 :::
 
+Na lista de contas você busca por banco ou titular e filtra por
+**Ativo**. Clique na linha para editar. Para tirar uma conta de uso,
+desmarque **Ativo**.
+
 ---
 
-## Caixa vs Conta Bancária — quando usar cada um
+## O que é lançado na conta
 
-| Situação | Registre no Caixa | Registre na Conta Bancária |
-|---|---|---|
-| Venda paga em dinheiro | ✅ Automático pela venda | |
-| Venda paga por PIX (confirmada pelo banco) | ✅ Automático pela venda | |
-| Recebimento de cliente por transferência | | ✅ Lançamento manual |
-| Pagamento de fornecedor em dinheiro | ✅ Saída manual (sangria) | |
-| Pagamento de fornecedor por PIX/TED | | ✅ Saída manual |
-| Pagamento de boleto | | ✅ Saída manual |
-| Depósito de dinheiro no banco | ✅ Saída manual | ✅ Entrada manual |
+Você não faz lançamentos à mão na conta. Eles são gerados pelo sistema:
 
-A regra geral é simples: **dinheiro físico → caixa. Conta no banco → conta bancária.**
+| Crédito (entra) | Débito (sai) |
+|---|---|
+| Venda paga com **PIX, cartão ou cheque** (na **Conta de destino** escolhida) | Compra paga com **PIX, cartão ou cheque** |
+| Baixa de conta a receber com tipo **Banco** ou **Cartão** | Baixa de conta a pagar com tipo **Banco** ou **Cartão** |
+| Cancelamento de compra paga pelo banco (o valor volta) | Cancelamento de venda paga pelo banco (o valor sai) |
+| | Devolução reembolsada pelo banco |
+
+---
+
+## Consultando o Extrato Bancário
+
+1. No menu, clique em **Financeiro → Extrato Bancário**
+2. Escolha a **conta**
+3. Ajuste o período (o padrão é do dia 1º do mês até hoje)
+4. Clique em **Consultar**
+
+O extrato tem as mesmas colunas do Caixa: **Data**, **Descrição**,
+**Origem**, **Crédito**, **Débito** e **Saldo**, com a linha **Saldo
+Anterior** no início e **Totais do Período** no fim. Clique em
+**🖨 Imprimir** para imprimir.
+
+---
+
+## Conferindo com o banco
+
+Compare o Extrato Bancário do sistema com o extrato do seu banco no mesmo
+período. Diferenças costumam ser:
+
+- Tarifas e taxas do banco, que o sistema não conhece
+- PIX ou cartão lançado na conta errada na hora da venda
+- Baixa feita com o tipo **Dinheiro** quando o valor caiu no banco
+
+:::tip Escolha a conta certa na venda
+Quando a venda tem PIX, cartão ou cheque, o sistema pede a **Conta de
+destino**. Escolher a conta onde o dinheiro realmente cai é o que deixa o
+extrato do sistema parecido com o do banco.
+:::
 
 ---
 
 ## Boas práticas
 
-**Cadastre todas as contas que você usa no negócio.** Se você usa Nubank,
-Inter e Caixa, cadastre as três. Manter contas fora do sistema cria
-pontos cegos no controle financeiro.
+**Cadastre todas as contas do negócio.** Conta fora do sistema é ponto
+cego no controle.
 
-**Registre os lançamentos no mesmo dia.** Acumular lançamentos para fazer
-no final do mês torna a conciliação um trabalho pesado e aumenta o risco
-de esquecer movimentações.
+**Não misture contas pessoais.** Cadastre só as contas usadas pelo
+negócio.
 
-**Use descrições que identifiquem a origem.** "Entrada" sem contexto não
-ajuda em nada na conciliação. "PIX recebido — Cliente João Silva — Parcela 2"
-é informação útil.
-
-**Faça a conciliação mensalmente.** Reserve um momento no início de cada
-mês para conciliar as contas do mês anterior. Com o hábito estabelecido,
-leva menos de 30 minutos por conta.
-
-**Não misture contas pessoais com contas do negócio.** Cadastre apenas
-as contas do CNPJ ou usadas exclusivamente pelo negócio. Misturar
-finanças pessoais com as do negócio distorce completamente os relatórios.
+**Confira o extrato todo mês.** Com o hábito, leva poucos minutos.
 
 ---
 
 ## Resumo da seção Financeiro
 
-Com contas a receber, contas a pagar, caixa e contas bancárias configurados,
-você tem controle completo sobre o dinheiro que entra e sai do negócio.
-
-**Explore os relatórios para transformar esses dados em decisões:**
+Com contas a receber, contas a pagar, caixa e contas bancárias, você
+acompanha o dinheiro que entra e sai do negócio.
 
 ➡️ [DRE Gerencial](../relatorios/dre-gerencial)
 ➡️ [Curva ABC de Clientes](../relatorios/curva-abc-clientes)

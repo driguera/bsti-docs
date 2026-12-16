@@ -14,9 +14,9 @@ sem que o operador precise selecionar nada manualmente.
 
 ## Como vincular uma tabela a um cliente
 
-1. Acesse **Cadastros → Clientes**
-2. Localize o cliente e clique no ícone de edição
-3. No campo **Tabela de Preço**, selecione a tabela desejada
+1. Acesse **Cadastros → Pessoas**
+2. Clique na linha do cliente para abrir o cadastro
+3. No campo **Tabela de preços**, selecione a tabela desejada
 4. Clique em **Salvar**
 
 A partir da próxima venda com esse cliente, os preços da tabela são
@@ -50,7 +50,7 @@ reflete automaticamente para todos os clientes vinculados a ela.
 **Trocar:** edite o cadastro do cliente e selecione uma tabela diferente.
 A nova tabela vale a partir da próxima venda.
 
-**Remover:** edite o cadastro do cliente e deixe o campo **Tabela de Preço**
+**Remover:** edite o cadastro do cliente e deixe o campo **Tabela de preços**
 em branco. O cliente voltará a comprar pelo preço de venda padrão dos produtos.
 
 Nenhuma alteração afeta vendas ou orçamentos já finalizados.
@@ -61,8 +61,8 @@ Nenhuma alteração afeta vendas ou orçamentos já finalizados.
 
 Mesmo que um cliente não tenha tabela vinculada — ou que você queira
 aplicar uma tabela diferente da padrão em uma venda específica —
-é possível selecionar manualmente uma tabela na tela de nova venda
-ou no orçamento.
+é possível escolher outra tabela no campo **Tabela de preços** do PDV,
+da Nova Venda ou do orçamento.
 
 Essa seleção manual vale apenas para aquele pedido e não altera
 o cadastro do cliente.
@@ -80,13 +80,18 @@ condição de atacado só nessa compra.
 
 ## Tabelas no PDV
 
-O PDV aplica a tabela vinculada ao cliente selecionado no início da
-venda. Se você usar o cliente consumidor padrão (venda balcão sem
-identificação), nenhuma tabela é aplicada — os preços são os padrões
-do cadastro de produtos.
+O PDV aplica a tabela do cliente selecionado. Ao trocar o cliente (pelo
+**Trocar** ou **F3**) com itens já no carrinho, o sistema pergunta se quer
+recalcular os preços com a tabela nova. O mesmo vale se você trocar a
+tabela no campo **Tabela de preços** do PDV.
 
-Para aplicar uma tabela no PDV, selecione o cliente antes de começar
-a adicionar os produtos.
+O cliente consumidor (venda de balcão) usa a tabela que estiver no
+cadastro dele. Se não tiver, valem os preços de venda dos itens.
+
+:::tip Escolha o cliente antes
+Selecione o cliente antes de adicionar os itens. Assim os preços já
+entram certos.
+:::
 
 ---
 

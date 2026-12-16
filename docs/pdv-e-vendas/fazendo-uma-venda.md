@@ -5,166 +5,173 @@ sidebar_position: 1
 
 # Fazendo uma venda
 
-O BSTI oferece duas formas de registrar uma venda: o **PDV** e a tela de
-**Vendas**. Cada uma serve a um propósito diferente — entender quando usar
-cada uma evita retrabalho e mantém o histórico organizado.
+O BSTI tem duas telas de venda: o **PDV**, feito para o balcão, e a
+**Nova Venda**, para pedidos que você monta com calma ou deixa salvos
+para terminar depois. As duas aceitam as mesmas formas de pagamento,
+inclusive a prazo.
 
 ---
 
-## PDV vs Vendas — qual usar?
+## PDV ou Nova Venda?
 
-| Situação | Use o PDV | Use Vendas |
+| Situação | PDV | Nova Venda |
 |---|---|---|
 | Venda rápida no balcão | ✅ | |
-| Cliente não identificado | ✅ | |
-| Pagamento à vista | ✅ | ✅ |
-| Venda a prazo com parcelamento | | ✅ |
-| Cliente identificado com histórico | | ✅ |
-| Pedido com muitos itens | | ✅ |
-| Necessidade de observações no pedido | | ✅ |
+| Começa com o cliente consumidor já escolhido | ✅ | |
+| Leitor de código de barras | ✅ | |
+| Venda a prazo, com parcelas | ✅ | ✅ |
+| Pagamento dividido em várias formas | ✅ | ✅ |
+| Guardar a venda como rascunho para terminar depois | | ✅ |
+| Observações no pedido | | ✅ |
 
 ---
 
 ## Vendendo pelo PDV
 
-### Acessando o PDV
+No menu superior, clique em **PDV**. O cursor já fica no campo de busca
+de produtos.
 
-No menu superior, clique em **PDV**. A tela abre com o campo de busca
-de produtos em destaque, pronto para receber o próximo item.
+### 1. Adicione os itens
 
----
+- **Busca:** digite parte da descrição ou o código e escolha na lista
+  (**↓ ↑** e **Enter** funcionam).
+- **Catálogo:** tecle **F2** ou clique em **📋 Catálogo** para ver todos
+  os itens por categoria.
+- **Código de barras:** se o parâmetro de leitura de GTIN estiver ligado,
+  clique em **📷 GTIN** e passe o leitor. Cada leitura adiciona o item.
+- **Item novo:** se o item não existir, use **Cadastrar item rápido** na
+  lista de busca.
 
-### Adicionando produtos
+Veja os detalhes em [Buscar itens e o catálogo (F2)](./buscando-itens-e-catalogo).
 
-**Por código de barras (mais rápido)**
-Passe o leitor no produto. O item é adicionado automaticamente à lista
-da venda sem nenhuma digitação.
+No carrinho, ajuste a **Qtd.** e o desconto do item (**Disc.%**). Para remover, clique em **✕**. Logo abaixo ficam o
+**Desc. total %** (ou em R$), o **Subtotal** e o **Total**.
 
-**Por busca de nome**
-Digite o nome ou parte do nome no campo de busca e selecione o produto
-na lista que aparecer.
+### 2. Confira o cliente
 
-**Por digitação do código**
-Digite o código do produto diretamente e pressione Enter.
+O PDV começa com o **cliente consumidor** configurado nos parâmetros.
+Para identificar o cliente, clique em **Trocar** ou tecle **F3**. Veja em
+[Buscar e cadastrar clientes na hora da venda](../cadastros/buscando-e-cadastrando-pessoas).
 
-:::tip Produto não encontrado no PDV?
+Com o cliente escolhido, o PDV aplica a **tabela de preços** dele, mostra
+o saldo de **crédito na loja** e, se o programa de fidelidade estiver
+ativo, a opção **Usar pontos nesta compra**.
 
-Se o sistema não localizar o produto, verifique se:
-- O nome foi digitado corretamente
-- O produto está cadastrado e **ativo** no sistema
-- O código de barras está cadastrado no produto
+### 3. Informe o pagamento
 
-Se precisar cadastrar um produto novo na hora sem sair do PDV, use o
-botão **+ Novo Produto** — um formulário rápido de cadastro é aberto
-sem interromper a venda.
+No painel **Pagamento**:
 
-:::
+1. Escolha a **Forma**
+2. Confira o **Valor** (vem com o que falta pagar)
+3. Preencha o que a forma pedir: **Recebido (R$)** no dinheiro (para o
+   troco), **Conta de destino** no PIX, cartão e cheque, **Parcelas** e
+   **1º Vencimento** na venda a prazo
+4. Clique em **+ Adicionar**
 
----
+Repita para dividir o pagamento. O painel mostra **Restante** até o total
+ser coberto e **✓ Completo** quando fecha. Veja
+[Formas de pagamento](./formas-de-pagamento).
 
-### Ajustando quantidades
+### 4. Finalize
 
-Após adicionar o produto, ajuste a quantidade se necessário:
+Clique em **Finalizar · R$ total**. O botão só libera com pelo menos um
+item e o pagamento completo.
 
-- Clique em **+** ou **−** para aumentar ou diminuir
-- Clique diretamente no número e digite a quantidade desejada
-- Para remover o item, clique no ícone de lixeira
+Ao finalizar, o sistema grava tudo de uma vez:
 
-O subtotal de cada linha e o total geral são atualizados automaticamente.
+- registra a venda com data, hora e usuário;
+- tira as quantidades do estoque;
+- lança o dinheiro no **Caixa** e o PIX, cartão e cheque na **conta
+  bancária** escolhida;
+- gera as **contas a receber**, se houver parcela a prazo;
+- desconta o crédito na loja usado e movimenta os pontos de fidelidade.
 
----
+Venda, estoque, financeiro e parcelas são gravados juntos: se der erro,
+nada disso fica pela metade.
 
-### Finalizando a venda
-
-Com todos os produtos adicionados, informe o pagamento no painel ao
-lado: escolha a **Forma**, confira o **Valor** e clique em **+ Adicionar**.
-Depois clique em **Finalizar**.
-
-Ao finalizar, o sistema:
-- Registra a venda com data, hora e usuário
-- Deduz as quantidades do estoque automaticamente
-- Lança a movimentação no caixa
-- Gera conta a receber (se for a prazo)
-
-Em seguida abre a janela **Venda #X finalizada**, onde você imprime o
-cupom, envia o resumo pelo WhatsApp do cliente ou inicia a próxima venda
-com **Enter**. Veja em
+Em seguida abre a janela **Venda #X finalizada**, para imprimir o cupom,
+enviar pelo WhatsApp ou começar a próxima venda com **Enter**. Veja
 [Depois de finalizar a venda](./depois-de-finalizar-a-venda).
 
 ---
 
-## Vendendo pela tela de Vendas
+## Vendendo pela Nova Venda
 
-### Acessando as Vendas
+No menu superior, clique em **Vendas** e depois em **+ Nova Venda**. A
+tela é dividida em blocos numerados:
 
-No menu superior, clique em **Vendas** e depois em **+ Nova Venda**.
+1. **Cliente:** busque pelo nome, CPF/CNPJ ou telefone, use **F3** para
+   o Localizar ou cadastre na hora. A tabela de preços do cliente é
+   aplicada sozinha
+2. **Itens:** busca, catálogo (**F2**) e cadastro rápido, como no PDV
+3. **Desconto:** em % ou em R$ sobre o total
+4. **Resumo:** subtotal, descontos e total
+5. **Pagamento:** igual ao PDV (Forma, Valor, Recebido, Conta de destino,
+   Parcelas e 1º Vencimento)
 
----
+E ainda um campo de **Observações**.
 
-### Identificando o cliente
-
-No campo **Cliente**, busque pelo nome ou CPF/CNPJ. Se o cliente não
-estiver cadastrado, você pode cadastrá-lo rapidamente clicando no ícone
-de adição ao lado do campo.
-
----
-
-### Adicionando produtos
-
-Busque o produto pelo nome ou código de barras no campo de busca de
-itens. Após selecionar, informe a quantidade. Repita para todos os
-produtos do pedido.
-
-Você pode aplicar **desconto por item** ou um **desconto geral** sobre
-o total do pedido — o sistema distribui o desconto proporcionalmente
-entre os itens.
-
----
-
-### Definindo a forma de pagamento
-
-Selecione como o cliente vai pagar. Para vendas a prazo, defina o número
-de parcelas e as datas de vencimento. O sistema gera as contas a receber
-automaticamente ao finalizar.
-
----
+Enquanto falta algo, o bloco **Para finalizar:** mostra o que resolver,
+como *Selecione um cliente* ou *Complete o pagamento*. Veja em
+[Buscar itens e o catálogo (F2)](./buscando-itens-e-catalogo).
 
 ### Salvando como rascunho
 
-Se precisar interromper o pedido antes de finalizar, clique em **Salvar**.
-O pedido fica com status **Rascunho** e pode ser retomado a qualquer
-momento na lista de Vendas.
+Clique em **Salvar Rascunho** para guardar o pedido e terminar depois. Ele
+fica na lista de Vendas com o status **Rascunho**.
 
-:::warning Atenção
+:::warning Rascunho não movimenta nada
 
-Um pedido em **Rascunho** não deduz o estoque nem gera movimentação
-financeira. Essas ações só acontecem quando o pedido é **Finalizado**.
+Um rascunho não tira estoque nem lança nada no financeiro. Isso só
+acontece quando a venda é **finalizada**.
 
 :::
 
----
-
-### Finalizando o pedido
-
-Clique em **Finalizar** para confirmar a venda. Um pedido finalizado
-não pode ser editado — apenas cancelado.
+Depois de finalizada, a venda não pode mais ser editada. Na tela da venda
+aparecem **🖨 Imprimir Cupom**, **Enviar no WhatsApp** e **Cancelar
+venda**.
 
 ---
 
 ## Cancelando uma venda
 
-Para cancelar uma venda já finalizada, localize o pedido na lista de
-Vendas, abra os detalhes e clique em **Cancelar**.
+Use o cancelamento para desfazer uma venda **finalizada** que não deveria
+existir: venda lançada por engano, cliente desistiu antes de pagar, PIX que
+não caiu.
 
-O cancelamento:
-- Reverte as quantidades no estoque
-- Cancela as contas a receber geradas
-- Registra o cancelamento no histórico
+1. Em **Vendas**, clique em **Cancelar** na linha da venda (ou em
+   **Cancelar venda** dentro dela)
+2. Informe o **Motivo** (de 3 a 200 caracteres)
+3. Clique em **Cancelar venda**
 
-:::info Venda não pode ser editada após finalizada
+O cancelamento desfaz tudo o que a venda fez:
 
-Se precisar corrigir um erro em uma venda finalizada, cancele o pedido
-e faça um novo com as informações corretas.
+- devolve os itens ao estoque;
+- tira do caixa e da conta bancária o que tinha entrado;
+- devolve ao cliente o crédito na loja que ele usou;
+- cancela as parcelas a prazo em aberto;
+- estorna os pontos de fidelidade.
+
+:::warning Quando o cancelamento é bloqueado
+
+O sistema **não deixa cancelar** quando:
+
+- **alguma parcela já foi recebida.** Nesse caso, use a
+  [Devolução](../trocas-e-devolucoes/como-fazer-uma-devolucao) para
+  reembolsar o cliente;
+- **a venda já tem uma devolução registrada.** Cancele a devolução antes
+  ou resolva tudo pela Devolução.
+
+:::
+
+O cancelamento não pode ser desfeito. Para corrigir uma venda finalizada,
+cancele e faça outra com os dados certos.
+
+:::info Pontos já gastos
+
+Se o cliente já usou em outra compra os pontos que ganhou nessa venda, o
+saldo dele não fica negativo: o sistema estorna só o que ainda está
+disponível.
 
 :::
 
@@ -172,10 +179,12 @@ e faça um novo com as informações corretas.
 
 ## Acompanhando as vendas
 
-Na lista de **Vendas**, você visualiza todos os pedidos com filtros por:
+Na lista de **Vendas** você vê número, data, cliente, total, forma de
+pagamento e status. Use os filtros:
 
-- **Período:** selecione o intervalo de datas
+- **Busca:** por cliente ou número
 - **Status:** Rascunho, Finalizado ou Cancelado
-- **Cliente:** filtre por um cliente específico
+- **Período:** data inicial e final
 
-O total faturado no período aparece em destaque no topo da lista.
+Na linha de cada venda finalizada ficam os botões **Devolver** (abre uma
+devolução já ligada à venda) e **Cancelar**.

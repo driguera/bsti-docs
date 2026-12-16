@@ -5,119 +5,86 @@ sidebar_position: 3
 
 # Seu primeiro produto
 
-Com a empresa configurada, o próximo passo é cadastrar os produtos que você
-vende. O cadastro de produtos é a base de tudo — sem ele não é possível
-registrar vendas, controlar estoque ou acompanhar compras.
+Com a empresa configurada, cadastre o que você vende. No BSTI, produtos e
+serviços são chamados de **itens**. Sem itens não dá para vender, comprar
+nem controlar estoque.
 
 ---
 
 ## Onde fica o cadastro
 
-No menu superior, clique em **Cadastros** e depois em **Produtos**.
-
-Você verá a lista de produtos cadastrados (vazia no começo). Clique no botão
-**+ Novo Produto** para abrir o formulário de cadastro.
+No menu, clique em **Cadastros → Itens** e depois em **+ Novo Item**.
 
 ---
 
-## Preenchendo o cadastro
-
-### Informações básicas
+## O mínimo para começar
 
 | Campo | O que colocar | Obrigatório |
 |---|---|---|
-| **Nome** | Nome do produto como você quer que apareça nas vendas e relatórios | ✅ Sim |
-| **Código de barras (GTIN)** | Código de barras do produto — pode ser lido com um leitor | Não |
-| **Categoria** | Grupo ao qual o produto pertence | Recomendado |
-| **Unidade** | Como o produto é vendido: UN, KG, CX, L, etc. | ✅ Sim |
-| **NCM** | Código fiscal do produto — use se precisar de controle tributário | Não |
+| **Tipo** | *00 – Mercadoria para Revenda* para o que você compra e revende, *09 – Serviços* para mão de obra | ✅ Sim |
+| **Descrição** | Nome do item como vai aparecer na venda e no cupom | ✅ Sim |
+| **Unidade (UN)** | UN, KG, L, M, CX… | Recomendado |
+| **Preço de Venda** | O preço que vai para o PDV | Recomendado |
+| **Categoria** | Grupo do item | Recomendado |
+| **GTIN** | O código de barras, se o produto tiver | Não |
+| **Estoque Mínimo** | Abaixo disso, o sistema avisa para repor | Não |
 
-:::tip Código de barras
+Clique em **Salvar**. O item já aparece na busca do PDV, das vendas e das
+compras.
 
-Se você tem um leitor de código de barras conectado ao computador, clique
-no campo GTIN e passe o leitor no produto. O código é preenchido
-automaticamente. Isso agiliza muito o cadastro de vários produtos.
+:::info Custo e estoque não são digitados aqui
+O custo vem das **compras** que você registra: o cadastro mostra o
+**Custo médio ponderado** e o **Último custo** calculados a partir delas.
+O **Estoque Atual** começa em zero e só muda por vendas, compras,
+devoluções ou pelo botão **Ajustar** na lista de itens.
+:::
 
+Veja todos os campos em [Itens (produtos e serviços)](../cadastros/produtos-e-servicos).
+
+---
+
+## Lançando o estoque inicial
+
+Você tem duas formas de colocar o saldo que já está na prateleira:
+
+- **Pela compra (recomendado):** registre uma compra com os itens e o
+  custo. Assim o sistema já fica com o custo médio para calcular a margem.
+  Veja [Pedidos de compra](../estoque-e-compras/pedidos-de-compra)
+- **Pelo ajuste manual:** na lista de itens, clique em **Ajustar**, escolha
+  **Entrada**, informe a quantidade e escreva "Estoque inicial" na
+  observação. Veja [Ajuste manual de estoque](../estoque-e-compras/ajuste-manual)
+
+:::tip Enquanto lança o estoque
+Deixe **Permite Estoque Negativo** em **SIM** em **Admin → Parâmetros**
+para não travar vendas de itens que ainda estão com saldo zero.
 :::
 
 ---
 
-### Preços e custos
+## Preciso cadastrar tudo antes de começar?
 
-| Campo | O que colocar |
-|---|---|
-| **Preço de custo** | Quanto você pagou pelo produto (ou quanto custa para produzir) |
-| **Markup (%)** | Percentual de lucro desejado sobre o custo |
-| **Preço de venda** | Calculado automaticamente com base no custo e markup — ou preencha diretamente |
-
-O sistema calcula o preço de venda automaticamente quando você informa o
-custo e o markup. Mas você pode também digitar o preço de venda diretamente
-se preferir.
-
-**Exemplo:**
-- Custo: R$ 50,00
-- Markup: 60%
-- Preço de venda calculado: R$ 80,00
-
----
-
-### Estoque
-
-| Campo | O que colocar |
-|---|---|
-| **Estoque atual** | Quantidade que você tem em mãos agora |
-| **Estoque mínimo** | Quantidade mínima aceitável — abaixo disso o sistema emite alerta |
-
-:::info Estoque mínimo
-
-O campo de estoque mínimo é opcional, mas vale preencher. Quando o estoque
-cair abaixo desse valor, o sistema exibe um alerta no Dashboard e na lista
-de produtos, te avisando que está na hora de repor.
-
-:::
-
----
-
-## Salvando o produto
-
-Após preencher os campos, clique em **Salvar**. O produto aparece na lista
-e já está disponível para uso no PDV e nas vendas.
-
----
-
-## Preciso cadastrar todos os produtos antes de começar?
-
-Não necessariamente. Você pode começar com os produtos que mais vende e ir
-cadastrando os demais aos poucos. O sistema também permite **cadastro rápido
-de produto diretamente no PDV** — se você estiver fazendo uma venda e o
-produto não estiver cadastrado, é possível criar um cadastro básico na hora
-sem sair da tela de venda.
+Não. Comece pelos itens que mais vende. Durante uma venda, se o item não
+existir, use **Cadastrar item rápido** na lista de busca: ele pede só
+descrição, preço de venda e unidade. Depois complete o cadastro em
+**Cadastros → Itens**.
 
 ---
 
 ## Dicas para um bom cadastro
 
-**Use nomes padronizados.** Evite abreviações diferentes para o mesmo produto.
-"BATERIA 60AH", "Bateria Heliar 60ah" e "BAT 60" são o mesmo produto — escolha
-um padrão e siga sempre.
+**Padronize os nomes.** "BATERIA 60AH", "Bateria Heliar 60ah" e "BAT 60"
+viram três itens diferentes. Escolha um padrão e siga sempre.
 
-**Preencha o código de barras.** Com o GTIN cadastrado, o PDV localiza o
-produto instantaneamente quando o leitor passa no produto — sem precisar
-digitar nada.
+**Cadastre o código de barras.** Com o GTIN e o leitor, o item entra na
+venda sem digitar nada.
 
-**Defina o estoque mínimo desde o início.** É um campo que a maioria ignora
-no começo e depois lamenta. Com ele preenchido, o sistema faz o trabalho de
-te avisar antes de você ficar sem mercadoria.
+**Defina o estoque mínimo.** O Dashboard avisa antes de o item acabar.
 
-**Organize por categorias.** Antes de cadastrar muitos produtos, crie as
-categorias que fazem sentido para o seu negócio (em Cadastros → Categorias).
-Depois fica muito mais fácil filtrar relatórios e encontrar produtos.
+**Crie as categorias antes.** Em **Cadastros → Categoria**. Fica mais fácil
+encontrar os itens no catálogo (**F2**) das vendas.
 
 ---
 
 ## Próximo passo
-
-Com pelo menos um produto cadastrado, você já pode registrar sua primeira
-venda no sistema.
 
 ➡️ [Sua primeira venda](./sua-primeira-venda)

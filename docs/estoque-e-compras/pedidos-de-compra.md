@@ -5,178 +5,166 @@ sidebar_position: 3
 
 # Pedidos de compra
 
-O módulo de compras registra a entrada de mercadorias no negócio —
-o que você comprou, de quem, quanto pagou e quando recebeu. Ao finalizar
-uma compra, o sistema adiciona as quantidades ao estoque automaticamente
-e atualiza o custo médio dos produtos. Se a compra foi a prazo, as
-contas a pagar são geradas automaticamente.
+A compra registra a entrada de mercadoria: de quem você comprou, o que
+chegou, quanto custou e como pagou. Ao finalizar, o sistema soma as
+quantidades no estoque e lança o pagamento no financeiro, tudo de uma vez.
 
 ---
 
-## Acessando as compras
+## Criando uma compra
 
-No menu superior, clique em **Compras**.
+No menu, clique em **Compras** e depois em **+ Nova Compra**. A tela tem
+estes blocos:
 
----
+### Fornecedor
 
-## Criando um pedido de compra
+Busque pelo nome, CPF/CNPJ ou telefone, ou aperte **F3** para abrir a tela
+**Localizar**. Só aparecem cadastros do tipo **Fornecedor**. Se ele ainda
+não existir, use o cadastro rápido, sem sair da compra. Veja
+[Buscar e cadastrar clientes na hora da venda](../cadastros/buscando-e-cadastrando-pessoas).
 
-1. Clique em **+ Nova Compra**
-2. Selecione o **fornecedor**
-3. Informe a **data da compra** (data real da nota fiscal ou da entrega)
-4. Adicione os **produtos** e quantidades recebidas
-5. Informe o **custo unitário** de cada item
-6. Selecione a **forma de pagamento**
-7. Se for a prazo, defina as parcelas e vencimentos
-8. Clique em **Finalizar** (ou **Salvar** para deixar em rascunho)
+### Nota Fiscal
 
----
+Informe **NF Número** e **NF Série**, se houver. Os dois são opcionais e
+aparecem na coluna **NF** da lista de compras.
 
-## Fornecedor
+### Itens
 
-Selecione o fornecedor de quem você está comprando. O fornecedor precisa
-estar cadastrado em **Cadastros → Clientes/Fornecedores** — se não
-estiver, cadastre antes de criar o pedido.
+Busque o item pelo nome ou código, ou aperte **F2** para abrir o catálogo.
+Em cada linha, informe a **Qtd.** e o **Preço Unit.**, que é o custo
+unitário da nota.
 
-Vincular o fornecedor à compra permite:
-- Rastrear o histórico de compras por fornecedor
-- Gerar contas a pagar no nome correto
-- Controlar quanto você deve para cada fornecedor
+Abaixo de cada item o sistema mostra o **Último custo** pago (valor, data e
+número da compra). Se o item nunca foi comprado, aparece **"Sem compra
+anterior, informe o custo"**. Veja
+[Buscar itens e o catálogo (F2)](../pdv-e-vendas/buscando-itens-e-catalogo).
 
----
-
-## Adicionando produtos
-
-Busque o produto pelo nome ou código de barras. Após selecionar,
-informe:
-
-**Quantidade:** quantas unidades você está recebendo nessa compra.
-
-**Custo unitário:** quanto você pagou por cada unidade. Esse valor
-é usado para atualizar o custo médio ponderado do produto no sistema.
-
-:::tip Custo da nota vs custo do sistema
-
-O custo que você informa aqui deve ser o custo real da nota fiscal —
-o preço que o fornecedor cobrou por unidade. Se houver frete ou outros
-custos adicionais que você quer ratear no custo do produto, some ao
-custo unitário antes de informar.
-
+:::tip Frete e outras despesas
+Se quiser que o frete entre no custo dos itens, some a parte de cada um ao
+preço unitário antes de informar.
 :::
 
+### Desconto
+
+Desconto sobre o total da compra, em **Desconto %** ou **Desconto R$**.
+
+### Pagamento
+
+Escolha uma **Forma de Pagamento**:
+
+| Forma | O que acontece ao finalizar |
+|---|---|
+| **Dinheiro** | Saída no **Caixa** |
+| **PIX**, **Cartão Débito**, **Cartão Crédito**, **Cheque** | Saída na **Conta bancária** escolhida (obrigatória) |
+| **A Prazo** | Gera as parcelas em **Contas a Pagar** |
+
+Na compra **A Prazo**, informe o **Nº de Parcelas** (até 120) e o
+**Vencimento da 1ª Parcela**. As demais vencem no mesmo dia dos meses
+seguintes. A compra aceita uma forma de pagamento por vez.
+
+### Observações
+
+Texto livre, para seu controle.
+
 ---
 
-## Formas de pagamento
+## Salvar Rascunho ou Finalizar Compra
 
-**À vista**
-A compra é paga no ato. Nenhuma conta a pagar é gerada — o pagamento
-é registrado diretamente no caixa ou na conta bancária conforme você
-configurar.
+**Salvar Rascunho** guarda a compra para terminar depois. O rascunho não
+mexe no estoque nem no financeiro e pode ser editado ou cancelado.
 
-**A prazo**
-Define as parcelas e datas de vencimento. O sistema gera automaticamente
-uma conta a pagar para cada parcela em **Financeiro → Contas a Pagar**.
+**Finalizar Compra** confirma a compra. Se faltar algo, o bloco
+**Para finalizar:** mostra o que é preciso, por exemplo:
 
----
+- **"Selecione um fornecedor."**
+- **"Adicione ao menos um item."**
+- **"Informe o custo de todos os itens."**
+- **"Escolha a conta bancária."**
+- **"Informe a data da 1ª parcela."**
 
-## Rascunho vs Finalizado
+Ao finalizar, numa operação só:
 
-**Rascunho**
-A compra foi iniciada mas não confirmada. Use quando estiver digitando
-a nota fiscal e precisar interromper. O rascunho:
-- Não adiciona nada ao estoque
-- Não gera contas a pagar
-- Pode ser editado ou excluído
+- As quantidades **entram no estoque**
+- O pagamento é lançado no **Caixa**, na **conta bancária** ou em
+  **Contas a Pagar**, conforme a forma escolhida
+- A compra passa a **Finalizado** e não pode mais ser editada
 
-**Finalizado**
-A compra foi confirmada. Ao finalizar:
-- As quantidades são **adicionadas ao estoque** automaticamente
-- O **custo médio** dos produtos é recalculado
-- Se a prazo, as **contas a pagar são geradas**
-- O pedido fica somente leitura — não pode mais ser editado
+Se algo der errado no meio, nada é gravado. Você não fica com estoque
+lançado sem o financeiro, nem o contrário.
 
-:::warning Uma vez finalizado, não pode ser editado
+A data da compra é o dia em que ela é salva ou finalizada. Não dá para
+informar outra data.
 
-Revise todos os itens, quantidades e custos antes de finalizar.
-Se cometeu um erro após finalizar, cancele a compra e crie uma nova
-com os dados corretos.
-
+:::info A compra não muda o custo do cadastro
+O custo digitado no cadastro do item não é alterado pela compra. O
+cadastro mostra, só para consulta, o **Custo médio ponderado** e o
+**Último custo**, calculados a partir das compras finalizadas.
 :::
 
 ---
 
 ## Cancelando uma compra
 
-Para cancelar uma compra já finalizada:
-
-1. Acesse **Compras** e localize o pedido
-2. Abra os detalhes e clique em **Cancelar**
+Na lista de **Compras**, compras finalizadas têm o botão **Cancelar**.
+Informe o **Motivo** (obrigatório, até 200 caracteres) e confirme.
 
 O cancelamento:
-- **Reverte as quantidades** adicionadas ao estoque
-- **Cancela as contas a pagar** em aberto geradas pela compra
-- Mantém o histórico do pedido com status **Cancelado**
 
-:::warning Contas a pagar já pagas não são revertidas
+- **Retira do estoque** o que a compra tinha somado
+- **Devolve** ao caixa ou à conta bancária o valor pago à vista
+- **Cancela** as parcelas em aberto em Contas a Pagar
+- Mantém a compra na lista com status **Cancelado**
 
-Se você já pagou parcelas dessa compra antes de cancelá-la, o sistema
-cancela apenas as parcelas ainda em aberto. O valor já pago precisa
-ser acertado diretamente com o fornecedor.
-
+:::warning Compra com parcela paga não pode ser cancelada
+Se alguma parcela da compra já foi paga em Contas a Pagar, o sistema não
+deixa cancelar. Resolva antes com o fornecedor.
 :::
 
----
+:::info Estoque negativo após o cancelamento
+Se parte do que entrou já foi vendida, o item pode ficar negativo. O
+sistema avisa quantos itens ficaram negativos. Confira e, se preciso,
+ajuste o estoque.
+:::
 
-## Acompanhando as compras
-
-Na lista de **Compras**, você visualiza todos os pedidos com filtros por:
-
-- **Período:** selecione o intervalo de datas
-- **Fornecedor:** veja todas as compras de um fornecedor específico
-- **Status:** Rascunho, Finalizado ou Cancelado
-
-O total comprado no período aparece em destaque no topo da lista.
+Um **rascunho** pode ser cancelado pelo botão **Cancelar rascunho**, dentro
+da compra. Ele só muda de status, já que não tinha mexido em nada.
 
 ---
 
-## Compras e o DRE
+## A lista de compras
 
-As compras finalizadas alimentam o **Custo das Mercadorias Vendidas (CMV)**
-no DRE Gerencial. O sistema usa o custo médio dos produtos vendidos
-para calcular o custo real de cada venda.
+A lista mostra número, data, fornecedor, NF, total, forma de pagamento e
+status. Dá para buscar por fornecedor ou número, filtrar por status
+(**Rascunho**, **Finalizado**, **Cancelado**) e por período. Clique na
+linha para abrir a compra.
 
-Para que o DRE reflita a realidade, é importante:
+---
 
-1. Finalizar as compras assim que a mercadoria chegar
-2. Informar o custo correto de cada item
-3. Não deixar compras em rascunho por longos períodos
+## Compras no DRE
+
+O DRE Gerencial usa as compras como **CMV** (custo das mercadorias
+vendidas):
+
+- **Regime de competência:** soma as compras finalizadas pela data da
+  compra
+- **Regime de caixa:** soma o que foi efetivamente pago no período
+
+Veja [DRE Gerencial](../relatorios/dre-gerencial).
 
 ---
 
 ## Boas práticas
 
-**Finalize a compra quando a mercadoria chegar, não quando pagar.**
-O estoque deve refletir o que você tem fisicamente. Se a mercadoria
-chegou mas o pagamento é em 30 dias, finalize a compra assim que receber
-— as contas a pagar são geradas automaticamente com o vencimento correto.
+**Finalize quando a mercadoria chegar, não quando pagar.** Na compra a
+prazo, as parcelas já ficam com os vencimentos certos.
 
-**Use o custo da nota fiscal.** Resista à tentação de usar preços
-arredondados ou estimados. O custo correto garante que o custo médio
-e o DRE reflitam a realidade do negócio.
+**Use o custo da nota.** O custo médio e o DRE dependem dele.
 
-**Sempre informe o fornecedor.** Compras sem fornecedor perdem
-rastreabilidade — você não saberá de quem veio a mercadoria e o
-histórico por fornecedor ficará incompleto.
-
-**Não deixe rascunhos antigos.** Um rascunho de compra de semanas
-atrás significa que o estoque está desatualizado. Finalize ou cancele
-— nunca deixe em rascunho indefinidamente.
+**Não deixe rascunhos esquecidos.** Rascunho antigo quer dizer estoque
+desatualizado. Finalize ou cancele.
 
 ---
 
 ## Próximo passo
-
-Com as compras controladas, configure o estoque mínimo para que o
-sistema te avise automaticamente quando for hora de repor.
 
 ➡️ [Estoque mínimo e alertas](./estoque-minimo-e-alertas)

@@ -8,25 +8,20 @@ sidebar_position: 1
 O DRE Gerencial (Demonstração do Resultado do Exercício) mostra se o seu
 negócio está dando lucro ou prejuízo em um determinado período. Ele reúne
 todas as receitas e despesas registradas no sistema e apresenta o resultado
-de forma estruturada — do faturamento bruto até o lucro líquido.
+de forma estruturada, do faturamento bruto até o resultado operacional.
 
 ---
 
 ## Acessando o DRE
 
-No menu superior, clique em **Relatórios** e depois em **DRE Gerencial**.
+No menu, clique em **Relatórios → Financeiro / DRE**.
 
 ---
 
 ## Escolhendo o período
 
-Selecione a data de início e de fim do período que você quer analisar.
-Períodos comuns:
-
-- **Mês atual:** visão do desempenho do mês em andamento
-- **Mês anterior:** fechamento do mês que passou
-- **Trimestre:** visão de médio prazo
-- **Ano:** balanço anual do negócio
+Escolha **Este mês** (padrão), **Mês anterior**, **Últimos 3 meses**,
+**Este ano** ou **Personalizado**, com data inicial e final.
 
 ---
 
@@ -73,62 +68,32 @@ mas ainda não recebeu) — ou ter caixa positivo e resultado negativo
 
 ## Estrutura do DRE
 
-### Receita Bruta de Vendas
-Total faturado com vendas de produtos e serviços no período.
+Escolha o regime nos botões **Competência** e **Caixa**. Abaixo deles, a
+tela lembra de onde vem cada número.
 
----
+| Linha | Competência | Caixa |
+|---|---|---|
+| **Receita Bruta de Vendas** / **Receita Recebida** | Vendas finalizadas, pela data da venda, antes dos descontos | Dinheiro recebido de vendas à vista e de baixas de contas a receber |
+| **(-) Descontos concedidos** | Descontos dados nas vendas | Não aparece |
+| **(-) Devoluções de vendas** | Devoluções confirmadas, pela data da devolução | Mostrado para informação |
+| **Receita Líquida** | Receita menos descontos e devoluções | Igual à receita recebida |
+| **(-) Custo das Mercadorias Vendidas (CMV)** | Compras finalizadas, pela data da compra | Parcelas de compras pagas no período |
+| **Lucro Bruto** | Receita Líquida − CMV | Receita Líquida − CMV |
+| **(-) Despesas Operacionais** | Contas a pagar lançadas à mão, pelo vencimento, separadas pela **categoria da despesa** | As mesmas, pela data de pagamento |
+| **Resultado Operacional** | Lucro Bruto − Despesas | Lucro Bruto − Despesas |
+| **Margem Operacional** | Resultado ÷ Receita Líquida | Resultado ÷ Receita Líquida |
 
-### Deduções
-Vendas canceladas e devoluções que reduzem a receita bruta.
+:::info O CMV aqui é o total comprado
+O BSTI usa como CMV o valor das **compras** do período, e não o custo de
+cada item vendido. Num mês em que você comprou muito para estoque, o CMV
+sobe e o lucro bruto cai, mesmo que as vendas não tenham mudado. Olhe
+períodos mais longos para essa diferença se equilibrar.
+:::
 
----
-
-### Receita Líquida de Vendas
-```
-Receita Líquida = Receita Bruta − Deduções
-```
-
----
-
-### Custo das Mercadorias Vendidas (CMV)
-Custo de aquisição dos produtos vendidos no período, calculado com base
-no custo médio ponderado de cada item.
-
----
-
-### Lucro Bruto
-```
-Lucro Bruto = Receita Líquida − CMV
-```
-Mostra quanto sobrou das vendas depois de pagar o custo das mercadorias —
-antes das despesas operacionais.
-
----
-
-### Despesas Operacionais
-Todas as despesas registradas em Contas a Pagar e lançamentos de caixa
-no período: aluguel, energia, funcionários, contador, marketing, etc.
-
----
-
-### Lucro Operacional
-```
-Lucro Operacional = Lucro Bruto − Despesas Operacionais
-```
-
----
-
-### Outras Receitas e Despesas
-Receitas e despesas não operacionais — juros recebidos, juros pagos,
-receitas financeiras, despesas extraordinárias.
-
----
-
-### Lucro Líquido
-```
-Lucro Líquido = Lucro Operacional + Outras Receitas − Outras Despesas
-```
-O resultado final do período — o que realmente ficou para o negócio.
+As despesas aparecem separadas por categoria (aluguel, salários,
+utilidades, marketing, impostos, manutenção e outras). Despesa sem
+categoria entra em **Outras despesas**. Veja
+[Contas a pagar](../financeiro/contas-a-pagar).
 
 ---
 
@@ -142,12 +107,12 @@ Indica quanto por cento do faturamento sobra após pagar o custo das
 mercadorias. Uma margem bruta de 40% significa que de cada R$ 100
 vendidos, R$ 40 sobram para pagar as despesas e gerar lucro.
 
-**Margem Líquida**
+**Margem Operacional** (mostrada na tela)
 ```
-Margem Líquida (%) = Lucro Líquido ÷ Receita Líquida × 100
+Margem Operacional (%) = Resultado Operacional ÷ Receita Líquida × 100
 ```
-Indica o lucro real em relação ao faturamento. Uma margem líquida de
-10% significa que de cada R$ 100 vendidos, R$ 10 ficam como lucro.
+Indica quanto sobra depois das compras e das despesas. Uma margem de 10%
+significa que de cada R$ 100 vendidos, R$ 10 ficam como resultado.
 
 ---
 
@@ -158,11 +123,11 @@ Verifique:
 
 **Vendas:** todas as vendas do período foram registradas e finalizadas?
 
-**Custos:** as compras foram finalizadas com os custos corretos? O custo
-médio dos produtos está atualizado?
+**Compras:** as compras do período foram finalizadas com os custos
+corretos?
 
 **Despesas:** todas as despesas do período foram lançadas em Contas a
-Pagar ou no Caixa? Aluguel, energia, salários, impostos?
+Pagar, com a categoria certa? Aluguel, energia, salários, impostos?
 
 **Baixas:** os recebimentos e pagamentos foram baixados na data correta?
 (especialmente importante no regime de caixa)
@@ -180,9 +145,8 @@ se o reflexo parecer errado, o problema está nos dados de entrada.
 
 ## Imprimindo o DRE
 
-Clique em **Imprimir** para gerar uma versão formatada do relatório
-pronta para impressão ou exportação em PDF. O documento inclui o
-cabeçalho com o nome da empresa e o período selecionado.
+Clique em **🖨 Imprimir** para imprimir ou salvar em PDF pela janela de
+impressão do navegador. O documento traz o período e o regime escolhidos.
 
 ---
 

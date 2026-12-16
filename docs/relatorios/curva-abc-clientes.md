@@ -15,16 +15,24 @@ merecem condições comerciais diferenciadas.
 
 ## Acessando o relatório
 
-No menu superior, clique em **Relatórios** e depois em **Curva ABC —
-Clientes**.
+No menu, clique em **Relatórios → Curva ABC**. A mesma tela tem as abas
+**Produtos** e **Clientes**: escolha **Clientes**.
 
 ---
 
 ## Definindo o período
 
-Selecione o período de análise. Assim como na curva de produtos, períodos
-mais longos (6 meses, 1 ano) oferecem uma visão mais estável e confiável
-do perfil real de cada cliente.
+Escolha o período: **Este mês** (padrão), **Mês anterior**, **Últimos 3
+meses**, **Este ano** ou **Personalizado**, com data inicial e final. A
+curva considera as vendas finalizadas nesse intervalo. Períodos mais
+longos dão uma visão mais estável; períodos curtos podem ser distorcidos
+por sazonalidade.
+
+### Limites das classes
+
+Por padrão, a **Classe A** vai até 80% da receita acumulada e a **Classe
+B** até 95%. O resto é **Classe C**. Você pode mudar os dois limites nos
+campos **Classe A até** e **Classe B até**.
 
 ---
 
@@ -72,15 +80,12 @@ clientes mas respondem por apenas 5% do faturamento.
 
 ---
 
-## Métricas disponíveis
+## O que a tela mostra
 
-**Por Quantidade comprada**
-Classifica os clientes pelo número de unidades adquiridas. Útil para
-identificar os clientes com maior frequência de compra.
-
-**Por Valor faturado**
-Classifica os clientes pelo total comprado em reais. É a métrica mais
-importante para gestão comercial e de relacionamento.
+A classificação é sempre pelo **valor comprado** por cliente no período
+(soma das vendas finalizadas). A tabela traz **#**, **Cliente**,
+**Receita**, **%**, **% Acumulada**, **Pedidos** e **Classe**. Clique em
+**🖨 Imprimir** para imprimir.
 
 ---
 

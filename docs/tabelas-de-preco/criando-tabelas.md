@@ -44,27 +44,27 @@ com exceções de preço específico para determinados produtos.
 
 ## Criando uma tabela de preço
 
-1. No menu superior, acesse **Cadastros → Tabelas de Preço**
-2. Clique em **+ Nova Tabela**
-3. Informe o **nome** da tabela (ex: "Atacado", "Revendedor SP", "VIP")
-4. Defina o **desconto geral** (percentual) — deixe em 0 se preferir
-   trabalhar apenas com preços específicos
-5. Clique em **Salvar**
+1. No menu, acesse **Cadastros → Tabelas de Preço**
+2. Clique em **+ Nova Tabela de Preços**
+3. Informe o **Nome** (ex: "Atacado", "Revendedor", "VIP") e, se quiser,
+   uma **Descrição**
+4. Defina o **Desconto padrão %**. Deixe em 0 se for trabalhar só com
+   preços específicos
+5. Deixe **Ativo** marcado
 
----
+### Preços específicos por produto
 
-## Adicionando preços específicos por produto
+Na mesma tela, no bloco **Preços específicos por produto**:
 
-Após criar a tabela, você pode definir preços individuais para produtos
-específicos:
+1. Em **Buscar produto...**, digite ao menos 2 letras e escolha o item
+2. Informe o **Preço (R$)** desse item nessa tabela
+3. Clique em **+ Adicionar**
 
-1. Abra a tabela criada
-2. Clique em **+ Adicionar Produto**
-3. Busque o produto pelo nome
-4. Informe o **preço específico** para esse produto nessa tabela
-5. Clique em **Salvar**
+Repita para cada item com preço diferente. Para tirar um item, use o
+botão de remover na linha dele. Ao terminar, clique em **Salvar**.
 
-Repita para todos os produtos que precisam de preço diferenciado nessa tabela.
+A lista de tabelas mostra o nome, o desconto padrão, quantos produtos têm
+preço específico e o status. Para alterar, clique em **Editar**.
 
 :::tip Desconto geral + exceções
 
@@ -94,15 +94,15 @@ A tabela é aplicada automaticamente quando o cliente selecionado tem
 uma tabela vinculada ao seu cadastro. Você não precisa fazer nada —
 os preços já aparecem corretos ao adicionar os produtos.
 
-Você também pode selecionar manualmente uma tabela diferente em uma
-venda ou orçamento específico — útil para aplicar uma condição especial
-em uma negociação pontual sem alterar a tabela padrão do cliente.
+Na **Nova Venda** e no **orçamento**, o campo **Tabela de preços** vem
+com a tabela do cliente e pode ser trocado só naquela venda. Ao trocar, os
+preços dos itens são recalculados.
 
 ---
 
 ## Editando e inativando tabelas
 
-**Editar:** abra a tabela e altere o desconto geral ou os preços específicos.
+**Editar:** clique em **Editar** e altere o desconto padrão ou os preços específicos.
 As alterações valem para as próximas vendas — não afetam pedidos já finalizados.
 
 **Inativar:** tabelas inativas não aparecem mais nas opções de seleção,

@@ -5,19 +5,18 @@ sidebar_position: 5
 
 # Orçamentos e cotações
 
-O módulo de orçamentos permite criar propostas formais para clientes,
-imprimir ou enviar por e-mail, e converter o orçamento aprovado em venda
-com um único clique — sem precisar redigitar nenhum dado.
+O orçamento é uma proposta para o cliente. Você monta os itens, define a
+validade, imprime ou envia por e-mail e, quando o cliente aprovar,
+converte em venda sem redigitar nada.
 
 ---
 
 ## Quando usar orçamentos
 
-- Cliente quer pesquisar preços antes de decidir
-- Venda de valor maior que exige aprovação
+- O cliente quer pesquisar preços antes de decidir
+- Venda de valor maior que precisa de aprovação
 - Serviço ou produto sob encomenda
 - Proposta formal para pessoa jurídica
-- Situações onde o cliente precisa de um documento para análise
 
 ---
 
@@ -25,154 +24,133 @@ com um único clique — sem precisar redigitar nenhum dado.
 
 1. No menu superior, clique em **Orçamentos**
 2. Clique em **+ Novo Orçamento**
-3. Selecione o **cliente** (obrigatório)
-4. Adicione os **produtos** e quantidades
-5. Aplique desconto se necessário (por item ou geral)
-6. Defina a **validade** do orçamento
-7. Adicione **observações** se precisar (aparecem no documento impresso)
-8. Clique em **Salvar**
+3. Busque o **cliente** pelo nome, CPF/CNPJ ou telefone, ou aperte **F3**
+   para abrir a tela **Localizar**. Se ele ainda não tiver cadastro, use o
+   cadastro rápido. Veja [Buscar e cadastrar clientes na hora da venda](../cadastros/buscando-e-cadastrando-pessoas)
+4. Confira a **Tabela de preços** (vem do cadastro do cliente, mas pode ser
+   trocada)
+5. Informe a **Validade do orçamento**
+6. Adicione os itens pela busca ou pelo catálogo (**F2**). Veja
+   [Buscar itens e o catálogo (F2)](./buscando-itens-e-catalogo)
+7. Se quiser, aplique um desconto sobre o total
+8. Escreva as **Observações**, se precisar
+9. Clique em **Salvar Orçamento**
+
+O cliente e a validade são obrigatórios. Sem eles, o sistema avisa
+**"Selecione um cliente."** ou **"Informe a validade do orçamento."**
 
 ---
 
 ## Campos do orçamento
 
-**Cliente**
-Obrigatório. O nome e os dados do cliente aparecem no documento impresso
-e no e-mail enviado.
+| Campo | Como funciona |
+|---|---|
+| **Cliente** | Obrigatório. Nome, CPF/CNPJ e e-mail aparecem no documento impresso |
+| **Tabela de preços** | Preenchida com a tabela do cadastro do cliente. Se escolher **Preço padrão do catálogo**, vale o preço de venda do item. Ao trocar a tabela, os preços dos itens são recalculados |
+| **Validade do orçamento** | Obrigatória. Não pode ser uma data no passado |
+| **Itens** | Descrição, unidade, quantidade, preço unitário e total de cada linha. Quantidade e preço unitário podem ser ajustados na linha |
+| **Desconto % / Desconto R$** | Desconto sobre o total do orçamento. Preencha um dos dois; o outro é calculado |
+| **Observações** | Texto livre que sai no documento impresso. Use para prazo de entrega, garantia ou condições comerciais |
 
 ---
 
-**Validade**
-Data até quando o orçamento é válido. Aparece no documento impresso —
-importante para gerenciar expectativas e proteger a proposta de variações
-de preço.
+## A lista de orçamentos
 
----
+Em **Orçamentos** você vê número, data, cliente, total, validade e status.
+Dá para buscar por cliente ou número, filtrar por status e por período.
 
-**Desconto**
-Você pode aplicar desconto de duas formas:
+| Status | Significado |
+|---|---|
+| **Orçamento** | Proposta em aberto, aguardando o cliente |
+| **Convertido** | O cliente aprovou e o orçamento virou venda |
+| **Cancelado** | Orçamento descartado |
 
-- **Por item:** clique no item e ajuste o percentual ou valor de desconto
-  individualmente
-- **Desconto geral:** aplica um percentual sobre o total e distribui
-  proporcionalmente entre os itens
+Quando a validade de um orçamento em aberto passa, a coluna **Validade**
+mostra a data em vermelho com o aviso **Vencido**. O status continua
+**Orçamento**. Para converter, edite antes e informe uma nova validade.
 
----
-
-**Observações**
-Campo livre que aparece no documento impresso. Use para incluir condições
-comerciais, prazo de entrega, condições de garantia ou qualquer informação
-relevante para o cliente.
-
----
-
-**Tabela de preço**
-Se o cliente tiver uma tabela de preço vinculada ao cadastro, ela é
-aplicada automaticamente ao criar o orçamento. Você também pode selecionar
-manualmente uma tabela diferente se necessário.
+Nos orçamentos em aberto aparecem os botões **Editar**, **Converter em
+Venda**, **Imprimir**, **E-mail** e **Cancelar**. Nos convertidos, **Ver**
+e **Imprimir**.
 
 ---
 
 ## Imprimindo o orçamento
 
-Com o orçamento salvo, clique em **Imprimir**. O sistema gera um documento
-formatado com:
+Clique em **Imprimir** na linha do orçamento. O documento traz:
 
-- Logo e dados da sua empresa
-- Dados do cliente
-- Tabela de itens com quantidades, preços unitários e subtotais
-- Desconto aplicado
-- Total geral
+- Dados da sua empresa
+- Cliente, CPF/CNPJ e e-mail
+- Itens com descrição, quantidade, preço unitário e total
+- Desconto e total geral
 - Validade
 - Observações
-- Campo para assinatura do cliente (opcional)
+- Espaço para **assinatura / aprovação do cliente**
 
-O documento é aberto em uma nova aba pronto para impressão.
+Pela janela de impressão do navegador você também pode salvar em PDF.
 
 ---
 
 ## Enviando por e-mail
 
-Para enviar o orçamento diretamente para o cliente:
+Clique em **E-mail** na linha do orçamento. O sistema abre o programa de
+e-mail do seu computador com:
 
-1. Abra o orçamento e clique em **Enviar por E-mail**
-2. O sistema abre o cliente de e-mail padrão do computador com:
-   - Destinatário preenchido com o e-mail do cliente cadastrado
-   - Assunto padrão com o número do orçamento
-   - O documento do orçamento como anexo (PDF)
-3. Revise e envie
+- O e-mail do cliente como destinatário
+- Um assunto com o número do orçamento e o nome da sua empresa
+- Um texto com o total e a validade da proposta
 
-:::info E-mail do cliente não cadastrado?
-
-Se o e-mail não estiver preenchido no cadastro do cliente, o campo
-de destinatário virá em branco. Preencha manualmente antes de enviar
-ou atualize o cadastro do cliente com o e-mail correto.
-
+:::info O documento não vai anexado
+O e-mail é aberto só com o texto. Se quiser mandar o documento completo,
+clique em **Imprimir**, salve em PDF e anexe à mensagem antes de enviar.
+Se o cliente não tiver e-mail no cadastro, o destinatário vem em branco.
 :::
 
 ---
 
 ## Convertendo orçamento em venda
 
-Quando o cliente aprovar o orçamento:
+Quando o cliente aprovar:
 
-1. Abra o orçamento na lista de **Orçamentos**
-2. Clique em **Converter em Venda**
-3. O sistema cria automaticamente um novo pedido de venda com todos os
-   itens, quantidades e preços do orçamento
-4. Selecione a forma de pagamento
-5. Finalize normalmente
+1. Na lista de **Orçamentos**, clique em **Converter em Venda**
+2. O orçamento abre com cliente e itens travados. Só a parte de
+   **pagamento** fica liberada
+3. Informe as formas de pagamento, com as mesmas opções do PDV (inclusive a
+   prazo, crédito na loja e pontos de fidelidade, quando houver)
+4. Se faltar algo, o bloco **Para finalizar:** mostra o que precisa
+   ser feito
+5. Clique em **Finalizar Venda** e confirme
 
-Após a conversão, o orçamento recebe o status **Convertido** e fica
-vinculado ao pedido de venda gerado.
+O orçamento passa a **Convertido** e a venda aparece em **Vendas**, já com
+a baixa de estoque e os lançamentos financeiros feitos.
 
-:::tip Zero retrabalho
-
-A conversão copia todos os dados do orçamento para a venda —
-você não precisa redigitar nenhum item. Isso elimina erros de digitação
-e agiliza o atendimento quando o cliente aprova a proposta.
-
+:::tip Precisa mudar um item antes de converter?
+Na conversão os itens ficam travados. Use **Editar**, ajuste, salve e
+depois clique em **Converter em Venda**.
 :::
-
----
-
-## Status dos orçamentos
-
-| Status | Significado |
-|---|---|
-| **Em aberto** | Orçamento criado, aguardando resposta do cliente |
-| **Convertido** | Cliente aprovou — venda foi gerada |
-| **Cancelado** | Orçamento descartado |
-| **Vencido** | Data de validade ultrapassada sem conversão |
-
----
-
-## Acompanhando os orçamentos
-
-Na lista de **Orçamentos**, você visualiza todas as propostas com filtros
-por status, cliente e período. Isso permite identificar:
-
-- Quantos orçamentos estão pendentes de resposta
-- Qual a taxa de conversão (orçamentos que viraram venda)
-- Clientes com orçamentos vencidos que podem ser recontactados
 
 ---
 
 ## Dúvidas frequentes
 
 **Posso editar um orçamento já enviado ao cliente?**
-Sim — orçamentos em aberto podem ser editados a qualquer momento. Se
-já foi enviado ao cliente, reenvie após a alteração para garantir que
-ele tenha a versão mais recente.
+Sim, enquanto ele estiver com status **Orçamento**. Depois de alterar,
+envie de novo para o cliente ter a versão certa.
 
-**O orçamento deduz o estoque?**
-Não. O estoque só é deduzido quando o pedido de venda é finalizado.
-Um orçamento não reserva nem compromete nenhuma quantidade em estoque.
+**O orçamento baixa o estoque?**
+Não. O orçamento não reserva nem baixa estoque. A baixa acontece só quando
+ele é convertido em venda.
 
-**Posso criar um orçamento sem cliente cadastrado?**
-Não — o cliente é obrigatório, pois seus dados aparecem no documento
-impresso. Cadastre o cliente rapidamente antes de criar o orçamento.
+**Posso criar um orçamento sem cliente?**
+Não. Se o cliente for novo, cadastre na hora pelo cadastro rápido, sem sair
+do orçamento.
 
-**Posso converter um orçamento vencido em venda?**
-Sim — o sistema permite a conversão independente da validade. A validade
-é um campo informativo para o cliente, não uma restrição técnica.
+**Posso converter um orçamento vencido?**
+Não direto. Na conversão a validade fica travada e o sistema mostra
+**"A data de validade não pode ser retroativa."** Clique em **Editar**,
+informe uma nova validade, salve e depois converta.
+
+**Dá para desfazer um orçamento convertido?**
+O orçamento convertido é a própria venda. Se precisar desfazer, cancele a
+venda em **Vendas**, seguindo as regras de
+[cancelamento](./fazendo-uma-venda).

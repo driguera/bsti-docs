@@ -5,175 +5,96 @@ sidebar_position: 3
 
 # Fornecedores
 
-O cadastro de fornecedores reúne as empresas e pessoas de quem você compra
-produtos para revender ou insumos para o seu negócio. Com os fornecedores
-cadastrados, você consegue registrar pedidos de compra, controlar contas a
-pagar e ter um histórico completo de quanto comprou de cada um.
+Fornecedores são as empresas e pessoas de quem você compra mercadorias ou
+insumos. Com eles cadastrados, você registra compras, controla as contas
+a pagar e sabe quanto comprou de cada um.
 
 ---
 
-## Acessando o cadastro
+## Onde ficam os fornecedores
 
-No menu superior, clique em **Cadastros** e depois em **Clientes**. Na mesma
-tela de cadastro de pessoas, você encontra os fornecedores — basta filtrar
-pelo tipo **Fornecedor** para visualizar somente eles.
+Fornecedores ficam no cadastro de **Pessoas**, junto com clientes e
+agentes. No menu superior, clique em **Cadastros** e depois em
+**Pessoas**. Para ver só os fornecedores, escolha **Fornecedor** no filtro
+de tipo.
 
-:::info Por que fornecedores ficam junto com clientes?
+Para cadastrar, clique em **+ Nova Pessoa** e, no campo **Tipo**, escolha
+**FORNECEDOR**. Os demais campos são os mesmos do cadastro de clientes.
+Veja a lista completa em [Clientes](./clientes).
 
-O BSTI usa um cadastro unificado de pessoas — clientes, fornecedores e
-ambos ao mesmo tempo ficam no mesmo lugar. Isso evita duplicidade quando
-uma empresa é tanto seu cliente quanto seu fornecedor, e simplifica a
-gestão de contatos.
+:::info Um tipo por cadastro
+
+Cada cadastro tem um único tipo: Cliente, Agente ou Fornecedor. Na Nova
+Compra, a busca mostra só os cadastros do tipo **Fornecedor**. Se uma
+empresa já cadastrada como cliente também vende para você, ela precisa
+aparecer como fornecedor para entrar na compra.
+
+:::
+
+:::tip Cadastrando durante a compra
+
+Na **Nova Compra** você pode cadastrar o fornecedor sem sair da tela: use
+**+ Cadastrar novo** na busca ou **+ Novo fornecedor** no Localizar (F3).
+O cadastro rápido já vem como Pessoa Jurídica e pede só razão social,
+CNPJ e WhatsApp. Veja em
+[Buscar e cadastrar clientes na hora da venda](./buscando-e-cadastrando-pessoas).
 
 :::
 
 ---
 
-## Cadastrando um novo fornecedor
+## Campos mais importantes para fornecedores
 
-Clique em **+ Novo** para abrir o formulário. No campo **Tipo**, selecione
-**Fornecedor** antes de preencher os demais dados.
-
----
-
-## Campos do cadastro
-
-### Tipo de pessoa
-
-| Tipo | Quando usar |
+| Campo | Por que preencher |
 |---|---|
-| **Pessoa Física (PF)** | Produtor rural, artesão, autônomo — fornecedor com CPF |
-| **Pessoa Jurídica (PJ)** | Distribuidora, atacadista, indústria — fornecedor com CNPJ |
+| **Razão Social** e **Nome Fantasia** | A busca encontra pelos dois. Use o nome fantasia no dia a dia, é mais rápido |
+| **CNPJ** (ou CPF) | Identifica o fornecedor e ajuda a conferir as notas |
+| **WhatsApp**, **Telefone** e **E-mail** | Negociação, entregas e boletos |
+| **Endereço** | Referência, principalmente com fornecedores de outras regiões |
+
+**Exemplo:** razão social `DISTRIBUIDORA NORTE LTDA`, nome fantasia
+`Distnorte`. Na compra, digitar `distnorte` já encontra.
 
 ---
 
-### Dados principais
+## Etiqueta "CP aberto"
 
-**Nome / Razão Social**
-Para pessoa física, o nome completo. Para pessoa jurídica, a razão social
-conforme consta no CNPJ.
-
----
-
-**Nome Fantasia** *(pessoa jurídica)*
-O nome comercial da empresa — como ela é conhecida no mercado. Aparece
-nas buscas e listagens para facilitar a identificação no dia a dia.
-
-**Exemplo:** razão social `DISTRIBUIDORA NORTE LTDA`, nome fantasia `Distnorte`.
-Use o nome fantasia nas buscas — é mais rápido de encontrar.
+Na lista de pessoas, a etiqueta **CP aberto** aparece ao lado do nome
+quando você tem contas a pagar pendentes para aquele fornecedor. Ela some
+assim que as parcelas são pagas.
 
 ---
 
-**CPF / CNPJ**
-Documento de identificação do fornecedor. Recomendado para fornecedores
-com quem você faz compras recorrentes — facilita a conciliação de notas
-fiscais e o controle de contas a pagar.
+## Fornecedores nas compras
 
----
+Na **Nova Compra**, o primeiro passo é escolher o fornecedor. Com ele na
+compra, o sistema:
 
-**Telefone e E-mail**
-Contatos do fornecedor para negociação de pedidos, dúvidas sobre entregas
-e solicitação de boletos.
+- guarda de quem veio cada lote de mercadoria;
+- gera as contas a pagar no nome certo, quando a compra é a prazo;
+- permite ver o histórico de compras por fornecedor.
 
----
+Veja em [Pedidos de compra](../estoque-e-compras/pedidos-de-compra).
 
-### Endereço
-
-Preencha o **CEP** e o sistema busca e preenche o endereço automaticamente.
-Informe o número e complemento manualmente.
-
-O endereço do fornecedor é útil para referência em pedidos e para organização
-do cadastro — especialmente quando você trabalha com fornecedores de várias
-regiões.
-
----
-
-**Observações**
-Campo livre para anotações internas: prazo de entrega habitual, condições
-comerciais negociadas, contato preferencial, restrições de pedido mínimo.
-Essas informações ficam visíveis para toda a equipe no momento do pedido.
-
----
-
-## Indicador na lista
-
-Na lista de fornecedores, o badge **CP aberto** aparece ao lado do nome
-quando você tem contas a pagar pendentes para aquele fornecedor — boletos
-ou parcelas de compras a prazo que ainda não foram quitados.
-
-Esse indicador é atualizado em tempo real. Assim que o pagamento é
-registrado, o badge desaparece automaticamente.
-
----
-
-## Fornecedores nos pedidos de compra
-
-Ao criar um novo pedido de compra, o sistema solicita o fornecedor. Com o
-cadastro feito, basta digitar o nome ou CNPJ para localizar rapidamente.
-
-Ter o fornecedor vinculado ao pedido permite:
-
-- Saber de quem veio cada lote de mercadoria
-- Controlar quanto você comprou de cada fornecedor no período
-- Rastrear o histórico de compras por fornecedor
-- Gerar automaticamente as contas a pagar no nome correto
-
----
-
-## Contas a pagar vinculadas ao fornecedor
-
-Quando você finaliza um pedido de compra **a prazo**, o sistema gera
-automaticamente as contas a pagar vinculadas ao fornecedor — uma parcela
-para cada vencimento acordado.
-
-Você acompanha e quita essas contas em **Financeiro → Contas a Pagar**,
-podendo filtrar por fornecedor para ver tudo que está pendente com cada um.
-
-:::tip Controle de vencimentos
-
-Acesse Contas a Pagar e filtre por fornecedor antes de fazer um novo
-pedido. Saber quanto você já deve para aquele fornecedor ajuda a negociar
-prazos melhores e evita comprometer o caixa.
-
-:::
-
----
-
-## Um cadastro, dois papéis
-
-Um mesmo cadastro pode ser **cliente e fornecedor ao mesmo tempo**. Isso
-acontece, por exemplo, quando você revende produtos de um fabricante que
-também compra serviços de você.
-
-Nesse caso, basta selecionar ambos os tipos no cadastro. O sistema exibirá
-os badges **CR aberto** (contas a receber) e **CP aberto** (contas a pagar)
-de forma independente para o mesmo cadastro.
+Para acompanhar o que você deve, acesse **Financeiro → Contas a Pagar** e
+busque pelo fornecedor.
 
 ---
 
 ## Boas práticas
 
-**Cadastre o fornecedor antes de registrar a compra.** Pedidos de compra
-sem fornecedor identificado perdem rastreabilidade — você não saberá de
-quem veio a mercadoria nem terá histórico de compras por fornecedor.
-
-**Use o campo de observações para condições comerciais.** Prazo de pagamento
-padrão, percentual de desconto negociado, pedido mínimo — anote aqui para
-que toda a equipe tenha acesso na hora de fazer um pedido.
-
 **Não crie fornecedores duplicados.** Antes de cadastrar, busque pelo CNPJ
-ou nome fantasia. Cadastros duplicados fragmentam o histórico de compras e
-dificultam o controle de contas a pagar.
+ou pelo nome fantasia.
 
-**Mantenha o telefone e e-mail atualizados.** Fornecedores mudam de contato
-com frequência. Um cadastro desatualizado atrasa a resolução de problemas
-com entregas e boletos.
+**Consulte as contas a pagar antes de uma nova compra a prazo.** Saber
+quanto você já deve para aquele fornecedor ajuda a negociar prazos e
+evita apertar o caixa.
+
+**Mantenha os contatos atualizados.** Fornecedores trocam de vendedor e de
+telefone com frequência.
 
 ---
 
 ## Próximo passo
-
-Com fornecedores cadastrados, você tem tudo pronto para registrar pedidos
-de compra e controlar a entrada de mercadoria no estoque.
 
 ➡️ [Categorias](./categorias)

@@ -30,7 +30,8 @@ Essa visão mostra:
 | Coluna | O que mostra |
 |---|---|
 | **Cliente** | Nome do cliente |
-| **Saldo atual** | Pontos disponíveis para resgate neste momento |
+| **Saldo de Pontos** | Pontos disponíveis para resgate neste momento |
+| **Valor equivalente** | Quanto esses pontos valem em desconto |
 
 Não há filtro de período nessa visão — ela sempre reflete o saldo
 em tempo real de todos os clientes com pontos ativos.
@@ -46,8 +47,9 @@ em tempo real de todos os clientes com pontos ativos.
 
 ## Extrato por cliente
 
-Para ver o histórico completo de movimentações de um cliente específico,
-selecione o cliente no campo de busca no topo do relatório.
+Para ver o histórico de um cliente, digite o nome em **Buscar cliente por
+nome...** e escolha na lista. Para voltar à lista geral, clique em **Ver
+todos os clientes ✕**.
 
 Com o cliente selecionado, defina o **período** que deseja analisar
 e o sistema exibe o extrato de todas as movimentações desse cliente
@@ -58,21 +60,16 @@ no intervalo escolhido.
 | Coluna | O que mostra |
 |---|---|
 | **Data** | Quando a movimentação ocorreu |
-| **Tipo** | Crédito (acúmulo) ou Débito (resgate ou estorno) |
-| **Pontos** | Quantidade de pontos movimentados |
-| **Origem** | O que gerou a movimentação — ex: "Pedido #0033", "Devolução #0002" |
-| **Saldo após** | Saldo do cliente após a movimentação |
+| **Tipo** | **Acúmulo**, **Resgate**, **Expiração**, **Estorno** ou **Ajuste Manual** |
+| **Origem** | O que gerou a movimentação, como a venda ou a devolução |
+| **Pontos** | Quantidade de pontos, positiva ou negativa |
 
 ### Saldos exibidos no extrato
 
-O relatório exibe dois valores de saldo lado a lado:
-
-**Saldo do período:** total de créditos menos total de débitos dentro
-do intervalo de datas selecionado. Mostra a evolução líquida dos pontos
-no período analisado.
-
-**Saldo atual:** saldo real disponível do cliente neste momento,
-independente do período selecionado. Sempre reflete o estado atual.
+No fim do extrato aparecem o **Total de créditos no período**, o **Total
+de débitos no período** e o **Saldo do período selecionado** (créditos
+menos débitos no intervalo). O saldo atual do cliente está na lista geral
+e na tela de venda.
 
 ---
 
@@ -80,17 +77,16 @@ independente do período selecionado. Sempre reflete o estado atual.
 
 **Verificar se um cliente usou pontos no mês:**
 Selecione o cliente, defina o período do mês e procure lançamentos
-do tipo Débito com origem "Pedido #xxxx".
+do tipo **Resgate**.
 
 **Ver o histórico de uma devolução específica:**
-No extrato do cliente, localize a linha com origem "Devolução #xxxx"
-para ver quantos pontos foram revertidos naquela devolução.
+No extrato do cliente, localize a linha do tipo **Estorno** ligada à
+devolução para ver quantos pontos foram retirados.
 
-**Identificar clientes com saldo próximo de expirar:**
-Cruze a lista de saldos com as datas de acúmulo no extrato para
-identificar clientes cujos pontos estão próximos do vencimento —
-uma oportunidade para comunicar proativamente e incentivá-los a
-resgatar antes de perder.
+**Identificar clientes perto de perder os pontos:**
+Os pontos expiram depois de um tempo sem compras. Veja no extrato a data
+do último **Acúmulo** dos clientes com saldo alto e chame quem está perto
+do prazo.
 
 **Auditar o total de pontos em circulação:**
 A lista geral sem filtro de cliente mostra todos os saldos ativos.
@@ -102,7 +98,6 @@ massivo.
 
 ## Relação com o extrato do cliente
 
-O Relatório de Fidelidade é um relatório gerencial — visão do gestor.
-O extrato individual do cliente (acessado em Cadastros → Clientes →
-ícone de Fidelidade) é a mesma informação em um formato voltado para
-consulta operacional no momento da venda. Os dados são idênticos.
+O Relatório de Fidelidade é a visão do gestor. Na hora da venda, o link
+**Ver extrato** no bloco de fidelidade mostra as últimas movimentações do
+cliente. Os dados são os mesmos.

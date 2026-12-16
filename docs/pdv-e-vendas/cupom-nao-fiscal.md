@@ -88,21 +88,22 @@ se necessário.
 
 ### Impressora térmica (bobina)
 
-Para impressoras térmicas de cupom (80mm ou 58mm), configure a impressora
-como padrão do Windows e, na janela de impressão do navegador:
+O cupom já sai no formato de bobina de **80mm**, com margens zeradas.
+Configure a impressora térmica como padrão do Windows e, na janela de
+impressão do navegador:
 
-- **Tamanho do papel:** selecione o tamanho correspondente à sua bobina
-  (80mm ou 58mm) — você pode precisar criar um tamanho personalizado
-  nas configurações da impressora
-- **Margens:** defina como **Nenhuma** ou **Mínima**
-- **Cabeçalhos e rodapés:** desative para evitar URLs e datas do navegador
-  no cupom
+- **Tamanho do papel:** escolha o tamanho da sua bobina. Para 58mm, pode
+  ser preciso criar um tamanho personalizado nas configurações da
+  impressora ou ajustar a **escala**
+- **Margens:** **Nenhuma** ou **Mínima**
+- **Cabeçalhos e rodapés:** desative para não sair o endereço e a data do
+  navegador no cupom
 
 ### Impressora comum (A4)
 
-Para impressoras convencionais, o cupom é formatado em tamanho A4.
-Funciona sem configuração adicional — clique em imprimir e o documento
-é gerado normalmente.
+Dá para imprimir em folha A4, mas o cupom continua estreito, no formato
+de bobina. Se o objetivo for só guardar um comprovante, escolha
+**Salvar como PDF** na janela de impressão.
 
 ---
 

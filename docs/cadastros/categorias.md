@@ -5,30 +5,22 @@ sidebar_position: 4
 
 # Categorias
 
-As categorias organizam seus produtos em grupos lógicos, facilitando buscas,
-filtros e a leitura dos relatórios. Uma boa estrutura de categorias desde o
-início faz diferença quando o volume de produtos cresce e quando você precisa
-analisar o desempenho de cada linha do seu negócio.
-
----
-
-## Acessando o cadastro
-
-No menu superior, clique em **Cadastros** e depois em **Categorias**.
+As categorias organizam seus itens em grupos, o que facilita a busca, os
+filtros e a leitura do cadastro. Uma boa estrutura desde o início faz
+diferença quando o número de itens cresce.
 
 ---
 
 ## Como as categorias funcionam no BSTI
 
-O sistema usa dois níveis de organização:
+O sistema usa dois níveis:
 
 **Categoria** → o grupo principal
 **Subcategoria** → divisão dentro de uma categoria
 
-Essa hierarquia de dois níveis é suficiente para a maioria dos negócios
-e evita uma estrutura desnecessariamente complexa.
-
 **Exemplo para uma loja de autopeças:**
+
+```
 Baterias
 ├── Automotiva
 ├── Moto
@@ -38,142 +30,100 @@ Baterias
 ├── Motor
 ├── Câmbio
 └── Diferencial
-
-Pneus
-├── Passeio
-├── Caminhonete
-└── Moto
-
+```
 
 ---
 
 ## Cadastrando categorias
 
-### Passo 1 — Crie as categorias principais
+### Passo 1: crie as categorias principais
 
-Clique em **+ Nova Categoria** e informe o nome do grupo principal.
-Mantenha os nomes curtos e claros — eles aparecem em filtros e relatórios.
+No menu superior, clique em **Cadastros** e depois em **Categoria**.
+Clique em **+ Nova Categoria**, informe a **Descrição** (até 100
+caracteres) e salve.
+
+Mantenha os nomes curtos e claros, porque eles aparecem nos filtros.
 
 ✅ Bom: `Baterias`, `Óleos`, `Pneus`, `Acessórios`
-❌ Evite: `Produtos de Bateria Automotiva e Afins`, `Óleos Lubrificantes e Graxas`
+❌ Evite: `Produtos de Bateria Automotiva e Afins`
 
----
+### Passo 2: crie as subcategorias
 
-### Passo 2 — Crie as subcategorias
-
-Acesse **Cadastros → Subcategorias** e clique em **+ Nova Subcategoria**.
-Selecione a categoria principal à qual ela pertence e informe o nome.
-
-Repita para todas as subdivisões que fizerem sentido para o seu negócio.
+Em **Cadastros → Subcategoria**, clique em **+ Nova Subcategoria**,
+escolha a **Categoria** a que ela pertence, informe a **Descrição** e
+salve.
 
 :::tip Comece simples
 
-Não tente criar todas as subdivisões possíveis no início. Crie o que você
-já sabe que precisa e acrescente subcategorias conforme o negócio exigir.
-É muito mais fácil adicionar do que reorganizar depois.
+Crie só o que você já sabe que precisa e acrescente subcategorias quando
+o negócio pedir. É mais fácil adicionar do que reorganizar depois.
 
 :::
 
 ---
 
-## Vinculando categorias aos produtos
+## Vinculando categorias aos itens
 
-No cadastro de um produto, selecione a **Categoria** e a **Subcategoria**
-nos campos correspondentes. Essa vinculação permite:
+No cadastro do item (**Cadastros → Itens**), escolha a **Categoria** e
+depois a **Subcategoria**. A subcategoria só libera depois que a categoria
+é escolhida.
 
-- Filtrar produtos por categoria na lista de produtos
-- Filtrar vendas por categoria nos relatórios
-- Segmentar a curva ABC por linha de produto
+Com os itens vinculados, você pode:
+
+- filtrar a lista de itens por categoria e subcategoria;
+- filtrar o **catálogo (F2)** por categoria na hora de vender ou comprar.
+  Veja em [Buscar itens e o catálogo (F2)](../pdv-e-vendas/buscando-itens-e-catalogo).
 
 ---
 
 ## Inativando uma categoria
 
-Categorias que você não usa mais podem ser inativadas — elas deixam de
-aparecer nas opções de seleção, mas os produtos já vinculados a elas
-continuam com o histórico preservado.
+Categorias que você não usa mais podem ser inativadas. Elas deixam de
+aparecer nos filtros e na escolha do item, e os itens já vinculados
+continuam como estão.
 
-:::warning Atenção ao inativar
+Para inativar, clique na linha da categoria, mude **Ativo** para **Não** e
+salve.
 
-Ao inativar uma categoria, as subcategorias vinculadas a ela também são
-inativadas automaticamente. Se você quiser manter as subcategorias ativas,
-transfira-as para outra categoria antes de inativar a principal.
+:::warning As subcategorias vão junto
+
+Se a categoria tiver subcategorias ativas, o sistema avisa e, ao
+confirmar, **inativa todas elas também**. Se quiser manter alguma, mude a
+subcategoria de categoria antes.
 
 :::
 
-Para inativar, clique no ícone de edição na linha da categoria, mude o
-campo **Ativo** para **Não** e salve.
-
 ---
 
-## Como as categorias aparecem nos relatórios
+## Planejando sua estrutura
 
-### Curva ABC de Produtos
+**Como você organiza as prateleiras?** Essa lógica física costuma ser um
+bom ponto de partida.
 
-O relatório de curva ABC permite filtrar por categoria — assim você
-consegue ver, por exemplo, quais baterias vendem mais, separado de quais
-óleos vendem mais. Sem categorias bem definidas, esse recorte não é possível.
-
-### DRE Gerencial
-
-O DRE mostra o resultado financeiro do negócio. Com categorias configuradas
-corretamente nos produtos, você consegue identificar quais linhas de produto
-contribuem mais para o faturamento.
-
-### Relatório de Vendas
-
-Filtre as vendas por período e por categoria para entender a sazonalidade
-de cada linha — quais produtos vendem mais em determinada época do ano.
-
----
-
-## Planejando sua estrutura de categorias
-
-Antes de criar as categorias, responda estas perguntas:
-
-**1. Como você naturalmente agrupa os seus produtos?**
-Pense em como você organizaria as prateleiras da sua loja. Essa lógica
-física costuma ser um bom ponto de partida para a estrutura digital.
-
-**2. Como você vai querer ver os relatórios?**
-Se quiser comparar o desempenho de "Baterias" versus "Pneus", esses
-precisam ser categorias separadas. Se não precisar desse recorte, podem
-estar na mesma categoria.
-
-**3. Quantos produtos você tem em cada grupo?**
-Grupos com menos de 5 produtos raramente precisam de subcategoria.
-Grupos com mais de 30 produtos geralmente se beneficiam da divisão.
+**Quantos itens há em cada grupo?** Grupos com menos de 5 itens raramente
+precisam de subcategoria. Grupos com mais de 30 costumam ganhar com a
+divisão.
 
 ---
 
 ## Boas práticas
 
-**Crie as categorias antes de cadastrar os produtos.** Com a estrutura
-pronta, você vincula cada produto à categoria correta no momento do
-cadastro — sem precisar voltar depois para corrigir.
+**Crie as categorias antes de cadastrar os itens.** Assim você vincula
+cada item no próprio cadastro, sem voltar depois.
 
-**Mantenha no máximo 10 categorias principais.** Acima disso, os filtros
-e relatórios ficam difíceis de interpretar. Se precisar de mais granularidade,
-use as subcategorias.
+**Mantenha poucas categorias principais.** Até umas 10 é fácil de ler. Se
+precisar de mais detalhe, use subcategorias.
 
-**Use nomes no singular ou no plural de forma consistente.** Escolha um
-padrão — `Bateria` ou `Baterias` — e siga para todas. Misturar os dois
-causa confusão visual nos filtros.
-
-**Revise a estrutura a cada 6 meses.** Com o crescimento do negócio,
-algumas categorias ficam grandes demais e precisam ser subdivididas,
-enquanto outras ficam vazias e podem ser desativadas.
+**Escolha singular ou plural e siga sempre.** `Bateria` ou `Baterias`,
+nunca os dois.
 
 ---
 
 ## Resumo da seção de Cadastros
 
-Com categorias, produtos, clientes e fornecedores configurados, a base
-do sistema está completa. Você tem tudo o que precisa para operar o
-dia a dia com controle.
+Com itens, clientes, fornecedores e categorias cadastrados, a base do
+sistema está pronta.
 
-**Os próximos passos dependem da sua necessidade mais urgente:**
-
-- Quer agilizar as vendas no balcão? → [Fazendo uma venda no PDV](../pdv-e-vendas/fazendo-uma-venda)
+- Quer agilizar as vendas no balcão? → [Fazendo uma venda](../pdv-e-vendas/fazendo-uma-venda)
 - Quer controlar o que os clientes te devem? → [Contas a Receber](../financeiro/contas-a-receber)
 - Quer registrar a entrada de mercadoria? → [Pedidos de Compra](../estoque-e-compras/pedidos-de-compra)

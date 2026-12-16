@@ -5,87 +5,75 @@ sidebar_position: 2
 
 # Ajuste manual de estoque
 
-O ajuste manual permite corrigir o saldo de estoque de um produto sem
-passar por uma venda ou compra. Ele é usado para registrar perdas,
-quebras, furtos, correções de inventário ou qualquer diferença entre
-o saldo do sistema e a quantidade física real.
+O ajuste manual corrige o saldo de um item sem passar por venda ou compra.
+Use para registrar perdas, quebras, vencimentos, sobras e faltas de
+inventário, ou para lançar o estoque inicial.
 
 ---
 
-## Quando usar o ajuste manual
+## Quando usar
 
-| Situação | Tipo de ajuste |
+| Situação | Tipo |
 |---|---|
-| Produto quebrado ou danificado | Saída |
-| Produto vencido descartado | Saída |
-| Furto ou perda identificada | Saída |
-| Correção de inventário (sobra) | Entrada |
-| Correção de inventário (falta) | Saída |
-| Erro de cadastro no estoque inicial | Entrada ou Saída |
+| Estoque inicial de um item recém-cadastrado | Entrada |
+| Sobra encontrada no inventário | Entrada |
+| Falta encontrada no inventário | Saída |
+| Item quebrado, danificado ou vencido | Saída |
+| Furto ou perda | Saída |
 | Amostra ou brinde retirado do estoque | Saída |
-| Devolução de cliente sem nota de venda | Entrada |
 
-:::warning Não edite o estoque diretamente no cadastro
+:::info O estoque não é editado no cadastro
+No cadastro do item, o campo **Estoque Atual** é só leitura e começa em
+zero. O saldo muda pelas vendas, compras e devoluções, ou pelo ajuste
+manual, que registra quem fez, quando e por quê.
+:::
 
-O campo de estoque no cadastro do produto não deve ser editado
-manualmente para corrigir quantidades. Use sempre o ajuste manual —
-ele mantém o histórico completo de quem fez o ajuste, quando e por quê.
-Editar o campo diretamente não deixa rastro e dificulta auditorias.
-
+:::tip Devolução de cliente
+Se um cliente devolveu um item, use **Devoluções** em vez do ajuste. Assim
+o estoque volta e o reembolso ao cliente também fica registrado. Veja
+[Como fazer uma devolução](../trocas-e-devolucoes/como-fazer-uma-devolucao).
 :::
 
 ---
 
-## Como fazer um ajuste manual
+## Como fazer
 
-1. Acesse **Cadastros → Produtos**
-2. Localize o produto que precisa de ajuste
-3. Clique no ícone de **Ajuste de Estoque** na linha do produto
-4. Selecione o tipo: **Entrada** ou **Saída**
-5. Informe a **quantidade** a ser ajustada
-6. Informe o **motivo** do ajuste
-7. Clique em **Confirmar**
+1. Acesse **Cadastros → Itens**
+2. Na linha do item, clique em **Ajustar**
+3. Escolha o **Tipo**: **Entrada** ou **Saída**
+4. Informe a **Quantidade** (aceita até três casas decimais, como 0,250)
+5. Escreva a **Observação** com o motivo
+6. Confira a prévia **Saldo atual → Novo saldo**
+7. Clique em **Salvar**
 
-O saldo do produto é atualizado imediatamente e o ajuste fica registrado
-no histórico de movimentações.
+O saldo é atualizado na hora e aparece a mensagem **"Estoque ajustado!"**
 
----
+A quantidade é sempre o quanto entra ou sai, não o saldo final.
 
-## Tipos de ajuste
+**Exemplo de entrada:** o sistema mostra 5 unidades, mas na prateleira há
+8. Faça uma **Entrada** de 3.
 
-### Entrada
+**Exemplo de saída:** o sistema mostra 20 unidades e você contou 17. Faça
+uma **Saída** de 3.
 
-Aumenta o saldo do produto. Use quando o estoque físico está maior
-do que o sistema indica — produto encontrado, devolução, correção
-de inventário.
-
-**Exemplo:** o sistema mostra 5 unidades, mas na prateleira você tem 8.
-Faça uma entrada de 3 unidades com o motivo "Correção de inventário".
-
----
-
-### Saída
-
-Reduz o saldo do produto. Use quando o estoque físico está menor
-do que o sistema indica — perda, quebra, furto, descarte.
-
-**Exemplo:** o sistema mostra 20 unidades, mas na prateleira você
-encontra 17. Faça uma saída de 3 unidades com o motivo "Diferença
-de inventário — causa não identificada".
+:::warning Saída pode deixar o saldo negativo
+O ajuste de saída não é bloqueado pelo parâmetro de estoque negativo. Se
+o **Novo saldo** aparecer negativo na prévia, confira a quantidade antes
+de salvar.
+:::
 
 ---
 
-## Preenchendo o motivo
+## Escrevendo a observação
 
-O campo de motivo é obrigatório e fica registrado permanentemente no
-histórico. Use descrições que façam sentido no futuro — você ou outra
-pessoa pode precisar entender esse ajuste meses depois.
+A observação é obrigatória e fica gravada junto com o ajuste. Escreva algo
+que faça sentido daqui a alguns meses.
 
 ✅ Bom:
-- "Produto danificado durante transporte — lote de 12/08/2026"
-- "Inventário físico — diferença encontrada na contagem"
-- "Amostra entregue ao cliente Rodrigo"
-- "Produto vencido — descartado em 15/08/2026"
+- "Inventário de 15/12 — falta na contagem"
+- "Quebra no transporte — pedido do fornecedor X"
+- "Produto vencido descartado em 10/12"
+- "Estoque inicial — implantação"
 
 ❌ Evite:
 - "Ajuste"
@@ -94,87 +82,47 @@ pessoa pode precisar entender esse ajuste meses depois.
 
 ---
 
-## Visualizando o histórico de ajustes
+## Ajuste e custo
 
-Todos os ajustes manuais ficam registrados no histórico de
-movimentações do produto junto com as entradas de compra e saídas
-de venda.
-
-Para consultar:
-
-1. Acesse **Cadastros → Produtos**
-2. Localize o produto
-3. Clique no ícone de **Histórico**
-4. Os ajustes aparecem com o tipo "Ajuste" e o motivo informado
-
-O histórico mostra a data, o usuário que fez o ajuste, a quantidade
-e o saldo resultante — rastreabilidade completa.
+O ajuste mexe só na quantidade. Ele não informa custo e não altera o custo
+médio nem o último custo do item, que vêm apenas das compras finalizadas.
 
 ---
 
-## Ajuste em lote (inventário)
+## Vários itens de uma vez (inventário)
 
-Se você fez um inventário físico e precisa ajustar vários produtos,
-faça os ajustes um por um — o sistema não tem função de ajuste em
-lote por enquanto.
+Não há ajuste em lote. Depois de contar, ajuste item por item. Para
+organizar:
 
-Uma forma eficiente de organizar o processo:
-
-1. Imprima ou exporte a lista de produtos com os saldos do sistema
-2. Faça a contagem física e anote as diferenças
-3. Para cada produto com diferença, acesse o ajuste manual e registre
-4. Use o motivo "Inventário físico — [data]" em todos para facilitar
-   a rastreabilidade
+1. Imprima o **Relatório de Estoque** (veja
+   [Acompanhando o estoque](./acompanhando-o-estoque))
+2. Conte e anote as diferenças
+3. Faça o ajuste de cada item com diferença
+4. Use a mesma observação em todos, como "Inventário 15/12", para
+   identificar o lote de ajustes depois
 
 ---
 
-## Impacto no custo médio
+## Quem pode ajustar
 
-Ajustes de **entrada** recalculam o custo médio ponderado do produto
-se você informar um custo diferente do atual. Se não informar custo,
-o sistema mantém o custo atual.
-
-Ajustes de **saída** não afetam o custo médio — apenas reduzem a
-quantidade em estoque.
-
----
-
-## Permissões
-
-O ajuste manual de estoque é uma operação sensível — uma saída indevida
-pode esconder furtos, e uma entrada pode inflar artificialmente o
-patrimônio. Certifique-se de que apenas usuários de confiança tenham
-acesso a essa funcionalidade.
-
-Configure os níveis de acesso dos usuários em
-**Admin → Usuários e Permissões**.
+Hoje, qualquer usuário ativo da empresa consegue fazer ajuste de estoque.
+Mantenha no sistema só as pessoas que precisam acessar. Veja
+[Usuários e permissões](../configuracoes/usuarios-e-permissoes).
 
 ---
 
 ## Boas práticas
 
-**Registre imediatamente.** Quando identificar uma quebra ou perda,
-faça o ajuste no mesmo momento. Acumular ajustes para fazer depois
-aumenta o risco de esquecer ou confundir as quantidades.
+**Registre na hora.** Quebrou, venceu, sumiu: ajuste no mesmo dia.
 
-**Seja específico no motivo.** O histórico de ajustes é um documento
-de auditoria. Motivos vagos não têm valor — descreva o que aconteceu
-de fato.
+**Seja específico na observação.** É ela que explica a diferença no
+futuro.
 
-**Investigue diferenças recorrentes.** Se o mesmo produto aparece
-com diferença toda vez que você faz o inventário, há um problema
-sistemático — processo de venda incorreto, furto recorrente, ou erro
-de cadastro. Ajustar o estoque resolve o sintoma, mas não a causa.
-
-**Faça inventários periódicos.** Inventários trimestrais mantêm o
-sistema alinhado com a realidade e permitem identificar perdas antes
-que se tornem grandes.
+**Investigue diferenças que se repetem.** Se o mesmo item sempre falta no
+inventário, há um problema de processo ou de cadastro a resolver.
 
 ---
 
 ## Próximo passo
-
-Com o estoque controlado, o próximo passo é aprender a registrar
-a entrada de mercadorias pelo módulo de compras.
 
 ➡️ [Pedidos de compra](./pedidos-de-compra)

@@ -6,8 +6,14 @@ sidebar_position: 2
 # Formas de ressarcimento
 
 Ao registrar uma devolução, você define como o cliente será ressarcido
-pelo valor dos produtos devolvidos. O BSTI oferece quatro formas de
-ressarcimento — cada uma com um efeito diferente no financeiro do sistema.
+pelo valor dos produtos devolvidos. O BSTI oferece quatro formas, cada uma
+com um efeito diferente no financeiro. Cada devolução usa uma forma só.
+
+:::info Valor reembolsado
+Hoje o reembolso é o **valor dos itens devolvidos** (quantidade × valor
+unitário), mostrado em **Total da Devolução**. Este artigo será atualizado
+se essa regra mudar.
+:::
 
 ---
 
@@ -19,21 +25,19 @@ O valor é devolvido em espécie ao cliente no ato da devolução.
 
 **Efeito no sistema:**
 - Lançamento de **saída no Caixa** no valor do ressarcimento
-- O saldo do caixa é reduzido imediatamente
 
 **Quando usar:** cliente quer o dinheiro de volta e você tem saldo
 disponível no caixa para devolver.
 
 ---
 
-### Conta Bancária
+### Transferência Bancária
 
-O valor é transferido para o cliente via PIX, TED ou depósito.
+O valor é devolvido ao cliente por PIX, TED ou depósito. Escolha a **Conta
+bancária de destino**, de onde o dinheiro sai.
 
 **Efeito no sistema:**
-- Lançamento de **saída na Conta Bancária** selecionada no valor
-  do ressarcimento
-- O saldo da conta bancária é reduzido
+- Lançamento de **saída** no Extrato Bancário da conta escolhida
 
 **Quando usar:** devolução de compras pagas por transferência ou PIX,
 ou quando o valor é alto demais para devolver em dinheiro físico.
@@ -44,7 +48,7 @@ ou quando o valor é alto demais para devolver em dinheiro físico.
 
 O valor fica registrado como **saldo de crédito** na conta do cliente
 no sistema. Ele pode usar esse crédito como forma de pagamento em
-compras futuras — no PDV, em Vendas ou em Orçamentos.
+compras futuras: no PDV, na Nova Venda ou na conversão de orçamento.
 
 **Efeito no sistema:**
 - Nenhuma saída financeira imediata
@@ -58,42 +62,28 @@ Saiba mais em [Crédito na loja](./credito-na-loja).
 
 ---
 
-### Estorno de Conta a Receber
+### Estorno de CR
 
 Cancela parcelas em aberto da venda original em vez de devolver dinheiro.
-O sistema identifica as parcelas ainda não pagas e as cancela até cobrir
-o valor do ressarcimento — sempre respeitando o valor integral de cada
-parcela (sem divisão de parcela).
+Só aparece habilitado na devolução **vinculada a uma venda**.
+
+O valor da devolução precisa bater **exatamente** com a soma de uma ou
+mais parcelas em aberto daquela venda. Quando bate, o sistema mostra
+**"Serão canceladas N parcela(s) em aberto totalizando R$ X."**
 
 **Efeito no sistema:**
-- Parcelas em aberto da venda original são canceladas até o valor
-  da devolução ser coberto
-- Nenhuma saída financeira — o cliente simplesmente deixa de dever
+- As parcelas indicadas são canceladas em Contas a Receber
+- Nenhum dinheiro sai: o cliente simplesmente deixa de dever
 
-**Quando usar:** a venda foi parcelada a prazo e o cliente ainda tem
-parcelas em aberto. Em vez de devolver dinheiro que ainda não recebeu,
-você cancela o que ainda está por vencer.
+**Quando usar:** a venda foi a prazo e o cliente ainda tem parcelas a
+pagar.
 
-:::info Correspondência de parcela inteira
-
-O sistema cancela parcelas inteiras — não divide uma parcela ao meio.
-Se o valor da devolução não corresponde exatamente a uma ou mais parcelas
-inteiras, o sistema cancela as parcelas necessárias para cobrir o valor
-e a diferença pode ser acertada manualmente.
-
+:::warning O valor precisa fechar com as parcelas
+O sistema não divide parcela. Se o valor não corresponde a um conjunto de
+parcelas em aberto, aparece **"O valor da devolução não corresponde
+exatamente a um conjunto de parcelas em aberto. Escolha outra forma de
+reembolso."** Nesse caso, use **Crédito na Loja**, por exemplo.
 :::
-
----
-
-## Ressarcimento combinado
-
-Assim como no pagamento de vendas, é possível combinar formas de
-ressarcimento quando o valor precisa ser dividido. Por exemplo:
-parte em crédito na loja e parte em dinheiro.
-
-Na tela de devolução, informe o valor de cada forma de ressarcimento
-até cobrir o total. O sistema distribui os efeitos financeiros
-proporcionalmente.
 
 ---
 
@@ -102,7 +92,7 @@ proporcionalmente.
 | Forma | Sai dinheiro do caixa? | Sai da conta bancária? | Gera crédito para o cliente? | Cancela parcelas? |
 |---|---|---|---|---|
 | **Dinheiro** | ✅ Sim | | | |
-| **Conta Bancária** | | ✅ Sim | | |
+| **Transferência Bancária** | | ✅ Sim | | |
 | **Crédito na Loja** | | | ✅ Sim | |
 | **Estorno de CR** | | | | ✅ Sim |
 
@@ -111,18 +101,18 @@ proporcionalmente.
 ## Como escolher a forma correta
 
 **O cliente quer o dinheiro de volta e pagou à vista em dinheiro ou PIX:**
-use Dinheiro ou Conta Bancária conforme como foi pago.
+use Dinheiro ou Transferência Bancária, conforme o cliente pagou.
 
 **O cliente vai trocar por outro produto ou voltar para comprar:**
-use Crédito na Loja — você preserva o caixa e o cliente tem incentivo
+use Crédito na Loja: você preserva o caixa e o cliente tem incentivo
 para voltar.
 
 **A venda foi parcelada a prazo e há parcelas em aberto:**
-use Estorno de Conta a Receber — é a forma mais limpa, sem movimentação
-financeira desnecessária.
+use Estorno de CR, se o valor fechar com as parcelas. Se não fechar, use
+Crédito na Loja.
 
 **O valor é alto e você não tem caixa suficiente:**
-use Crédito na Loja ou Conta Bancária para preservar o caixa físico.
+use Crédito na Loja ou Transferência Bancária para preservar o caixa.
 
 ---
 

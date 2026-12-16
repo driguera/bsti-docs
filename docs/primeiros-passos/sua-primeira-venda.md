@@ -5,137 +5,107 @@ sidebar_position: 4
 
 # Sua primeira venda
 
-Com a empresa configurada e pelo menos um produto cadastrado, você está pronto
-para registrar sua primeira venda. O BSTI oferece duas formas de vender:
-o **PDV** (para vendas rápidas no balcão) e a tela de **Vendas** (para pedidos
-mais detalhados, com identificação do cliente e parcelamento).
-
-Neste guia vamos usar o **PDV** — é o caminho mais rápido para o dia a dia.
+Com a empresa configurada e pelo menos um item cadastrado, você já pode
+vender. O BSTI tem duas telas de venda: o **PDV**, para o balcão, e a
+**Nova Venda**, para pedidos mais detalhados. Neste guia vamos usar o PDV,
+o caminho mais rápido do dia a dia.
 
 ---
 
-## Acessando o PDV
+## 1. Abra o PDV
 
-No menu superior, clique em **PDV**. A tela de ponto de venda abre com um
-campo de busca de produtos no centro.
+No menu, clique em **PDV**. O cursor já fica no campo de busca de itens.
 
----
-
-## Adicionando produtos
-
-Você tem três formas de adicionar um produto à venda:
-
-### 1. Código de barras (mais rápido)
-Se você tem um leitor de código de barras, basta passar o leitor no produto.
-O sistema localiza e adiciona automaticamente.
-
-### 2. Busca por nome
-Clique no campo de busca, digite o nome ou parte do nome do produto e
-selecione na lista que aparecer.
-
-### 3. Digitando o código
-Se souber o código do produto, digite diretamente no campo e pressione Enter.
+:::info Antes da primeira venda de balcão
+Configure o **Cliente Consumidor** em **Admin → Parâmetros**. Sem ele, a
+venda sem cliente identificado não finaliza. Veja
+[Configurando sua empresa](./configurando-sua-empresa).
+:::
 
 ---
 
-## Ajustando a quantidade
+## 2. Adicione os itens
 
-Após adicionar o produto, você pode:
+- **Busca:** digite parte do nome ou o código e escolha na lista (as
+  setas e o **Enter** funcionam)
+- **Catálogo:** tecle **F2** para ver todos os itens por categoria
+- **Código de barras:** com a leitura de GTIN ligada nos parâmetros,
+  clique em **📷 GTIN** e passe o leitor
+- **Item que não existe:** use **Cadastrar item rápido** na lista de busca
 
-- Clicar no **+** ou **−** para ajustar a quantidade
-- Clicar diretamente no número da quantidade e digitar o valor desejado
-
-Para remover um item da venda, clique no ícone de lixeira ao lado do produto.
+No carrinho, ajuste a **Qtd.** e, se quiser, o desconto do item
+(**Disc.%**). Para tirar um item, clique em **✕**.
 
 ---
 
-## Finalizando a venda
+## 3. Identifique o cliente (opcional)
 
-Com os produtos adicionados, clique em **Finalizar Venda**. Uma tela de
-pagamento vai aparecer com o valor total da compra.
+O PDV começa com o cliente consumidor. Para vender no nome de alguém,
+clique em **Trocar** ou tecle **F3** e busque por nome, CPF/CNPJ ou
+telefone. Se for um cliente novo, cadastre na hora pelo cadastro rápido.
 
-### Escolhendo a forma de pagamento
+Cliente identificado ganha pontos de fidelidade (se o programa estiver
+ativo) e pode comprar a prazo.
 
-Selecione como o cliente vai pagar:
+---
 
-| Forma | Quando usar |
+## 4. Informe o pagamento
+
+No painel **Pagamento**:
+
+1. Escolha a **Forma**
+2. Confira o **Valor** (vem com o que falta pagar)
+3. Preencha o que a forma pedir: **Recebido (R$)** no dinheiro, para o
+   troco, **Conta de destino** no PIX, cartão e cheque, **Parcelas** e
+   **1º Vencimento** na venda a prazo
+4. Clique em **+ Adicionar**
+
+Quer dividir? Adicione outra forma para o **Restante**. Quando fechar o
+total, aparece **✓ Completo**.
+
+| Forma | Para onde vai |
 |---|---|
-| **Dinheiro** | Pagamento em espécie — o sistema calcula o troco automaticamente |
-| **Cartão de Débito** | Pagamento no débito |
-| **Cartão de Crédito** | Pagamento no crédito |
-| **PIX** | O sistema gera um QR Code para o cliente escanear |
-| **A Prazo** | Para vendas fiadas — gera uma conta a receber automaticamente |
-
-### Pagamento com PIX
-
-Ao selecionar PIX, o sistema gera um QR Code na tela. O cliente escaneia com
-o aplicativo do banco e o pagamento é confirmado. 
-
-:::info Confirmação manual
-
-O sistema não confirma o PIX automaticamente — você precisa verificar no
-seu aplicativo bancário que o pagamento foi recebido e então clicar em
-**Confirmar** para finalizar a venda.
-
-:::
-
-### Pagamento dividido
-
-Se o cliente quiser pagar parte em dinheiro e parte no cartão, por exemplo,
-o BSTI suporta **pagamento dividido entre múltiplas formas**. Informe o valor
-de cada forma de pagamento e o sistema distribui automaticamente.
+| **Dinheiro** | Caixa (o sistema calcula o troco) |
+| **PIX**, **Cartão Débito**, **Cartão Crédito**, **Cheque** | Conta bancária escolhida |
+| **A Prazo** | Contas a Receber, uma parcela por mês |
+| **Crédito na Loja** | Saldo de crédito do cliente (só aparece se ele tiver saldo) |
 
 ---
 
-## Confirmando a venda
+## 5. Finalize
 
-Após selecionar a forma de pagamento e confirmar os valores, clique em
-**Confirmar Venda**. O sistema:
+Clique em **Finalizar · R$ total**. O sistema grava a venda, baixa o
+estoque e lança o financeiro de uma vez.
 
-- Registra a venda com data e hora
-- Deduz as quantidades vendidas do estoque automaticamente
-- Gera a movimentação financeira no caixa
-- Se for a prazo, cria a conta a receber para o cliente
+**Com PIX:** antes de tudo abre a **Cobrança PIX** com o QR Code. O
+cliente paga pelo aplicativo do banco, você confere no **seu** aplicativo
+e clica em **Fechar**. O sistema não confirma o PIX sozinho, e a venda já
+foi registrada ao clicar em **Finalizar**.
 
-Uma mensagem de sucesso confirma que a venda foi registrada.
-
----
-
-## Recibo para o cliente
-
-Após confirmar a venda, o sistema oferece a opção de **imprimir o recibo**.
-O recibo não tem valor fiscal — é um comprovante interno da transação,
-com os itens, valores e forma de pagamento.
-
-:::tip Dica
-
-Se o cliente não precisar do recibo impresso, você pode simplesmente fechar
-a janela e já está pronto para a próxima venda.
-
-:::
+Depois abre a janela **Venda #X finalizada**: imprima o cupom (sem valor
+fiscal), envie o resumo pelo WhatsApp ou tecle **Enter** para a próxima
+venda. Veja [Depois de finalizar a venda](../pdv-e-vendas/depois-de-finalizar-a-venda).
 
 ---
 
-## A venda apareceu no sistema?
+## A venda apareceu?
 
-Você pode confirmar a venda registrada de duas formas:
+- **Dashboard:** o total de vendas já inclui a venda
+- **Vendas:** a venda aparece na lista com status **Finalizado**
 
-**No Dashboard:** acesse o menu **Dashboard** — o total de vendas do dia
-aparece atualizado imediatamente.
-
-**Na lista de Vendas:** acesse **Vendas** no menu superior — a venda aparece
-no topo da lista com o status **Finalizado**.
+Errou? Em **Vendas**, use **Cancelar** na linha da venda e informe o
+motivo. O estoque e o financeiro são desfeitos. Veja as regras em
+[Fazendo uma venda](../pdv-e-vendas/fazendo-uma-venda).
 
 ---
 
-## Parabéns — o ciclo básico está completo
+## O ciclo básico está completo
 
-Você configurou a empresa, cadastrou produtos e registrou a primeira venda.
-A partir daqui, o sistema já está funcionando para o dia a dia.
-
-**Explore os próximos módulos conforme a sua necessidade:**
-
-- Quer controlar o que os clientes te devem? → [Contas a Receber](../financeiro/contas-a-receber)
-- Quer registrar as compras de mercadoria? → [Pedidos de Compra](../estoque-e-compras/pedidos-de-compra)
-- Quer ver se o negócio está dando lucro? → [DRE Gerencial](../relatorios/dre-gerencial)
-- Quer fazer uma cotação para o cliente? → [Orçamentos e Cotações](../pdv-e-vendas/orcamentos-e-cotacoes)
+- Quer controlar o que os clientes te devem? →
+  [Contas a Receber](../financeiro/contas-a-receber)
+- Quer registrar a compra de mercadoria? →
+  [Pedidos de Compra](../estoque-e-compras/pedidos-de-compra)
+- Quer ver se o negócio está dando lucro? →
+  [DRE Gerencial](../relatorios/dre-gerencial)
+- Quer mandar uma proposta para o cliente? →
+  [Orçamentos e cotações](../pdv-e-vendas/orcamentos-e-cotacoes)

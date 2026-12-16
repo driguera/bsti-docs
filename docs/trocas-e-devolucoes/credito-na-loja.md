@@ -5,118 +5,88 @@ sidebar_position: 3
 
 # Crédito na loja
 
-O crédito na loja é um saldo em reais vinculado ao cadastro do cliente
-que pode ser usado como forma de pagamento em compras futuras. Ele é
-gerado quando você escolhe a opção **Crédito na Loja** como forma de
-ressarcimento em uma devolução — uma alternativa prática à devolução
-em dinheiro que beneficia tanto o cliente quanto o fluxo de caixa
-do negócio.
+O crédito na loja é um saldo em reais guardado no cadastro do cliente, que
+ele usa como forma de pagamento nas próximas compras. Ele nasce de uma
+devolução reembolsada com **Crédito na Loja**: o cliente fica com o valor
+e nada sai do seu caixa.
 
 ---
 
 ## Como o crédito é gerado
 
-O saldo de crédito na loja é criado automaticamente ao finalizar uma
-devolução com a forma de ressarcimento **Crédito na Loja**. O valor
-dos produtos devolvidos é creditado diretamente no saldo do cliente —
-sem nenhuma saída financeira do seu caixa.
+Ao salvar uma devolução com a forma de reembolso **Crédito na Loja**, o
+**Total da Devolução** é somado ao saldo de crédito do cliente.
 
-Exemplo: cliente devolveu R$ 80,00 em produtos → saldo de crédito
-do cliente fica em R$ 80,00 disponível para uso.
+Exemplo: o cliente devolveu R$ 80,00 em produtos. O saldo de crédito dele
+passa a ter R$ 80,00 a mais.
 
----
-
-## Consultando o saldo de crédito do cliente
-
-O saldo de crédito aparece automaticamente ao selecionar o cliente
-em uma venda, PDV ou orçamento — junto ao nome do cliente, o sistema
-exibe o saldo disponível para uso.
-
-Você também pode consultar o saldo acessando o cadastro do cliente em
-**Cadastros → Clientes** e abrindo os detalhes do cliente.
+Veja [Como fazer uma devolução](./como-fazer-uma-devolucao).
 
 ---
 
-## Usando o crédito em uma nova compra
+## Vendo o saldo do cliente
 
-O crédito na loja funciona como uma forma de pagamento — disponível
-em todos os contextos de venda do sistema.
+Ao escolher o cliente no **PDV**, na **Nova Venda** ou num **orçamento**,
+o sistema mostra **💰 Crédito disponível: R$ X**, se ele tiver saldo.
 
-### No PDV
-
-1. Selecione o cliente no início da venda
-2. Adicione os produtos normalmente
-3. Clique em **Finalizar Venda**
-4. Na tela de pagamento, selecione **Crédito na Loja**
-5. O sistema exibe o saldo disponível — informe quanto será usado
-6. Complete o restante com outra forma de pagamento se necessário
-7. Confirme a venda
-
-### Em Vendas
-
-1. Selecione o cliente no pedido
-2. Adicione os produtos
-3. Na seção de pagamento, selecione **Crédito na Loja**
-4. Informe o valor a usar (até o limite do saldo disponível)
-5. Complete com outra forma se o saldo não cobrir o total
-6. Finalize o pedido
-
-### Em Orçamentos
-
-Ao converter um orçamento em venda, o crédito na loja pode ser
-aplicado na etapa de pagamento da conversão.
+:::info Onde o saldo não aparece
+O saldo não aparece no cadastro do cliente em **Cadastros → Pessoas**, e
+ainda não há uma tela com o histórico de uso do crédito. Para consultar,
+comece uma venda e selecione o cliente.
+:::
 
 ---
 
-## Pagamento parcial com crédito
+## Usando o crédito numa compra
 
-O crédito na loja pode ser combinado com outras formas de pagamento.
-Se o saldo do cliente for de R$ 50,00 e a compra for de R$ 120,00,
-o cliente pode usar os R$ 50,00 de crédito e pagar os R$ 70,00
-restantes em dinheiro, cartão ou PIX.
+O crédito funciona como uma forma de pagamento. A opção **Crédito na Loja
+(saldo: R$ X)** só aparece na lista de formas quando o cliente
+selecionado tem saldo.
 
-O sistema deduz o crédito usado do saldo do cliente automaticamente
-ao finalizar a venda.
+1. Selecione o cliente
+2. Adicione os itens normalmente
+3. Na parte de pagamento, escolha **Crédito na Loja**
+4. Informe quanto do crédito será usado (até o saldo disponível)
+5. Se o crédito não cobrir tudo, adicione outra forma para o restante
+6. Finalize a venda
+
+Funciona igual no **PDV**, na **Nova Venda** e na **conversão de
+orçamento em venda**. Se você tentar usar mais do que o saldo, o sistema
+avisa **"Saldo de crédito insuficiente."**
+
+Ao finalizar, o valor usado é descontado do saldo do cliente.
 
 ---
 
-## Saldo insuficiente
+## Pagamento combinado
 
-Se o valor da compra for menor que o saldo de crédito disponível,
-o sistema usa apenas o necessário e o saldo restante permanece
-para uso futuro. O crédito não expira — fica disponível até ser
-totalmente utilizado.
+Se o saldo é de R$ 50,00 e a compra é de R$ 120,00, use os R$ 50,00 em
+**Crédito na Loja** e os R$ 70,00 restantes em dinheiro, cartão ou PIX.
+
+Se a compra for menor que o saldo, use só o necessário. O que sobra fica
+para a próxima compra. O crédito não expira.
+
+---
+
+## Cancelamento de venda paga com crédito
+
+Se você cancelar uma venda em que o cliente usou crédito na loja, o valor
+usado volta para o saldo dele.
 
 ---
 
 ## Crédito e pontos de fidelidade
 
-Compras pagas com crédito na loja geram pontos de fidelidade
-normalmente — o crédito é tratado como qualquer outra forma de
-pagamento para fins de acúmulo de pontos.
-
----
-
-## Histórico de uso do crédito
-
-O histórico de movimentações do crédito na loja — geração por
-devolução e uso em compras — fica registrado no cadastro do cliente.
-Para consultar, acesse **Cadastros → Clientes**, localize o cliente
-e abra o histórico de crédito.
+Compras pagas com crédito na loja geram pontos de fidelidade normalmente:
+os pontos são calculados sobre o valor total da venda, qualquer que seja a
+forma de pagamento.
 
 ---
 
 ## Boas práticas
 
-**Ofereça crédito na loja como primeira opção.** Para o negócio,
-é a forma de ressarcimento mais vantajosa — o cliente volta para
-comprar e o caixa não é impactado. Para o cliente que vai trocar
-por outro produto, é igualmente conveniente.
+**Ofereça o crédito como primeira opção de reembolso.** O caixa não é
+afetado e o cliente tem motivo para voltar.
 
-**Informe o cliente sobre o saldo.** Ao finalizar uma devolução com
-crédito, comunique claramente o valor disponível e como ele pode
-ser usado. Um cliente que não sabe que tem crédito não vai usá-lo.
-
-**Consulte o saldo antes de iniciar a venda.** O sistema exibe
-o saldo ao selecionar o cliente, mas verificar antes evita surpresas
-na hora do pagamento.
+**Avise o cliente do saldo.** Ao salvar a devolução, diga o valor que ficou
+de crédito. Cliente que não sabe que tem crédito não volta para usar.

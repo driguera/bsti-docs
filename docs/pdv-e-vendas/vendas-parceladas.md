@@ -5,156 +5,106 @@ sidebar_position: 4
 
 # Vendas parceladas
 
-O BSTI permite registrar vendas a prazo com parcelamento automático —
-o sistema divide o valor total, gera as contas a receber e controla
-os vencimentos de cada parcela. Tudo que você precisa fazer é definir
-quantas parcelas e quando vencem.
+A forma **A prazo (crediário)** registra vendas em que o cliente paga
+depois. O sistema divide o valor, gera uma conta a receber para cada
+parcela e controla os vencimentos.
 
 ---
 
-## Quando usar venda a prazo
+## Quando usar
 
-Use a forma de pagamento **A Prazo** quando:
+- O cliente vai pagar depois (fiado, carnê, boleto combinado)
+- A venda é dividida em parcelas com datas definidas
+- Você quer controlar quanto cada cliente te deve
 
-- O cliente vai pagar depois (fiado, carnê, boleto informal)
-- A venda é dividida em parcelas com datas específicas
-- Você quer controlar o que cada cliente te deve
+:::info Cartão parcelado na maquininha não é "a prazo"
 
-:::info Parcelamento no cartão de crédito
-
-O parcelamento feito diretamente na **maquininha de cartão** não é
-controlado pelo BSTI — esse processo acontece entre o cliente e a
-operadora do cartão. No sistema, esse tipo de venda é registrado
-como **Cartão de Crédito** à vista.
-
-Se quiser controlar internamente as parcelas do cartão, registre como
-**A Prazo** e defina os vencimentos manualmente.
+O parcelamento na maquininha é entre o cliente e a operadora. Registre
+como **Cartão Crédito** pelo total da venda.
 
 :::
 
 ---
 
-## Como registrar uma venda parcelada
+## Registrando uma venda a prazo
 
-Vendas parceladas são registradas pela tela de **Vendas** — não pelo PDV,
-que é voltado para operações rápidas à vista.
+Dá para vender a prazo no **PDV**, na **Nova Venda** e ao **converter um
+orçamento**.
 
-### Passo a passo
-
-1. Acesse **Vendas → + Nova Venda**
-2. Selecione o cliente (obrigatório para vendas a prazo)
-3. Adicione os produtos normalmente
-4. Na seção de pagamento, selecione **A Prazo**
-5. Defina o número de parcelas
-6. Defina a data do primeiro vencimento
-7. O sistema calcula e distribui as parcelas automaticamente
-8. Clique em **Finalizar**
+1. Escolha o **cliente**. No PDV, troque o cliente consumidor pelo
+   cliente de verdade: sem ele, você não sabe a quem cobrar
+2. Adicione os itens
+3. No pagamento, escolha **A prazo (crediário)**
+4. Confira o **Valor** (pode ser só uma parte da venda, combinada com
+   outra forma, como uma entrada em dinheiro)
+5. Informe o número de **Parcelas** e a data do **1º Vencimento**
+6. Clique em **+ Adicionar** e depois em **Finalizar**
 
 ---
 
-## Como o sistema calcula as parcelas
+## Como as parcelas são calculadas
 
-O valor total da venda é dividido igualmente pelo número de parcelas.
-Se a divisão não for exata, o sistema ajusta o centavo na última parcela.
+O valor a prazo é dividido igualmente pelo número de parcelas. Se a
+divisão não for exata, a **última parcela** absorve a diferença de
+centavos. Os vencimentos são mensais, a partir do 1º vencimento.
 
 **Exemplo:**
-- Total: R$ 300,00
-- Parcelas: 3x
-- Primeiro vencimento: 15/09/2026
-- Resultado:
-  - Parcela 1: R$ 100,00 — vence 15/09/2026
-  - Parcela 2: R$ 100,00 — vence 15/10/2026
-  - Parcela 3: R$ 100,00 — vence 15/11/2026
+- Valor a prazo: R$ 100,00 em 3x, 1º vencimento em 15/01/2027
+- Parcela 1: R$ 33,33, vence 15/01/2027
+- Parcela 2: R$ 33,33, vence 15/02/2027
+- Parcela 3: R$ 33,34, vence 15/03/2027
 
-Os vencimentos seguem intervalos mensais a partir da data do primeiro
-vencimento.
+Cada parcela aparece em Contas a Receber com a descrição
+*Pedido #0042 - Parcela 1/3*.
 
 ---
 
 ## Acompanhando as parcelas
 
-Após finalizar a venda, as contas a receber geradas ficam disponíveis
-em **Financeiro → Contas a Receber**.
+As parcelas ficam em **Financeiro → Contas a Receber**. Lá você busca pelo
+cliente e filtra pelo status (Em aberto, Vencido, Pago, Cancelado).
 
-Na lista de contas a receber, você pode filtrar por:
+:::tip Identifique quem já deve antes de vender
 
-- **Cliente:** ver todas as parcelas de um cliente específico
-- **Período de vencimento:** ver o que vence em determinado intervalo
-- **Status:** em aberto, pagas ou vencidas
-
-:::tip Identifique inadimplentes antes de vender mais
-
-Na lista de **Clientes**, o badge **CR aberto** aparece ao lado do nome
-de quem tem parcelas em aberto. Verifique antes de fazer uma nova
-venda a prazo para o mesmo cliente.
+Em **Cadastros → Pessoas**, a etiqueta **CR aberto** aparece ao lado de
+quem tem parcelas em aberto. Confira antes de vender a prazo de novo para
+o mesmo cliente.
 
 :::
 
 ---
 
-## Registrando o pagamento de uma parcela
+## Recebendo uma parcela
 
-Quando o cliente pagar uma parcela:
+1. Em **Financeiro → Contas a Receber**, localize a parcela
+2. Clique em **Dar Baixa**
+3. Informe a **Data de Pagamento** e o **Tipo de Baixa** (Dinheiro, Banco
+   ou Cartão). Para Banco e Cartão, escolha a **Conta**
+4. Clique em **Confirmar Baixa**
 
-1. Acesse **Financeiro → Contas a Receber**
-2. Localize a parcela pelo nome do cliente ou pelo vencimento
-3. Clique em **Dar Baixa**
-4. Confirme o valor e a data do recebimento
-5. Clique em **Confirmar**
+A parcela passa para **Pago** e o valor entra no Caixa (dinheiro) ou na
+conta bancária escolhida. Para cobrar por PIX, use o botão **PIX** na
+linha da parcela, que mostra um QR Code com o valor exato. Veja
+[Contas a receber](../financeiro/contas-a-receber).
 
-O sistema registra o recebimento, atualiza o status da parcela para
-**Pago** e lança a entrada no caixa.
-
----
-
-## Recebendo com PIX nas parcelas
-
-Para cobrar uma parcela via PIX, localize a conta a receber e clique
-no ícone **PIX** na linha da parcela. Um QR Code com o valor exato
-é gerado para o cliente escanear.
-
-Após confirmar o recebimento no seu banco, dê a baixa normalmente.
+Cada parcela é baixada separadamente. Se o cliente quiser quitar várias
+de uma vez, dê baixa em cada uma.
 
 ---
 
 ## Parcelas vencidas
 
-Parcelas com data de vencimento anterior à data atual e ainda com status
-**Em Aberto** são exibidas com destaque na lista de contas a receber —
-sinalizando inadimplência.
-
-O sistema não cobra nem notifica o cliente automaticamente. O contato
-para cobrança é feito por você, fora do sistema.
+Parcelas com vencimento passado e ainda não pagas aparecem com o status
+**Vencido**. O sistema não cobra o cliente sozinho: a cobrança é com
+você.
 
 ---
 
-## Antecipação de parcelas
+## Cancelando ou desfazendo uma venda parcelada
 
-Se o cliente quiser pagar várias parcelas de uma vez ou antecipar o
-saldo devedor, dê a baixa em cada parcela individualmente com a data
-de pagamento real.
-
-Não há função de "liquidar tudo" em um único clique — cada parcela é
-quitada separadamente para manter o histórico correto.
-
----
-
-## Cancelando uma venda parcelada
-
-Se precisar cancelar uma venda que gerou parcelas:
-
-1. Acesse **Vendas** e localize o pedido
-2. Abra os detalhes e clique em **Cancelar**
-
-O cancelamento:
-- Reverte o estoque dos produtos
-- Cancela todas as parcelas ainda em aberto
-- Mantém o histórico das parcelas já pagas (sem estorno automático)
-
-:::warning Parcelas já pagas não são estornadas automaticamente
-
-Se o cliente já pagou parte das parcelas e você cancela a venda, o
-sistema cancela apenas as parcelas em aberto. O valor já recebido
-precisa ser devolvido ou compensado manualmente.
-
-:::
+- **Nenhuma parcela paga:** cancele a venda em **Vendas**. As parcelas em
+  aberto são canceladas e os itens voltam ao estoque. Veja em
+  [Fazendo uma venda](./fazendo-uma-venda).
+- **Alguma parcela já paga:** o sistema não deixa cancelar. Use a
+  [Devolução](../trocas-e-devolucoes/como-fazer-uma-devolucao). Nela, a
+  forma **Estorno de CR** cancela as parcelas que ainda estão em aberto.

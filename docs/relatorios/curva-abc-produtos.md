@@ -15,17 +15,24 @@ concentrar atenção, estoque e esforço de compra.
 
 ## Acessando o relatório
 
-No menu superior, clique em **Relatórios** e depois em **Curva ABC —
-Produtos**.
+No menu, clique em **Relatórios → Curva ABC**. A mesma tela tem as abas
+**Produtos** e **Clientes**: escolha **Produtos**.
 
 ---
 
 ## Definindo o período
 
-Selecione o período de análise. A curva ABC é calculada com base nas
-vendas finalizadas nesse intervalo de tempo. Períodos mais longos
-(6 meses, 1 ano) dão uma visão mais estável e confiável — períodos
-curtos podem ser distorcidos por sazonalidade ou eventos pontuais.
+Escolha o período: **Este mês** (padrão), **Mês anterior**, **Últimos 3
+meses**, **Este ano** ou **Personalizado**, com data inicial e final. A
+curva considera as vendas finalizadas nesse intervalo. Períodos mais
+longos dão uma visão mais estável; períodos curtos podem ser distorcidos
+por sazonalidade.
+
+### Limites das classes
+
+Por padrão, a **Classe A** vai até 80% da receita acumulada e a **Classe
+B** até 95%. O resto é **Classe C**. Você pode mudar os dois limites nos
+campos **Classe A até** e **Classe B até**.
 
 ---
 
@@ -73,23 +80,18 @@ costumam ser 50% do catálogo. Alta diversidade, baixo impacto.
 
 ---
 
-## Métricas disponíveis
+## O que a tela mostra
 
-O relatório permite visualizar a curva ABC por dois critérios:
+A classificação é sempre pela **receita** de cada produto no período
+(soma do valor dos itens vendidos). No topo ficam os totais: **Total de
+itens**, quantos estão em cada classe e a **Receita total**.
 
-**Por Quantidade vendida**
-Classifica os produtos pelo número de unidades vendidas no período.
-Útil para identificar os produtos com maior giro — os que movimentam
-mais o estoque.
+A tabela traz **#**, **Produto**, **Receita**, **%**, **% Acumulada**,
+**Qtd. vendida** e **Classe**. Use a coluna **Qtd. vendida** para comparar
+giro e faturamento: um produto pode vender muitas unidades e faturar
+pouco, e vice-versa.
 
-**Por Valor faturado**
-Classifica os produtos pelo faturamento total gerado (quantidade ×
-preço de venda). É a métrica mais comum para gestão comercial —
-mostra os produtos que mais contribuem para a receita.
-
-Use os dois critérios e compare. Um produto pode ter alto giro
-(muitas unidades) mas baixo faturamento (preço unitário baixo) —
-e vice-versa.
+Clique em **🖨 Imprimir** para imprimir.
 
 ---
 
@@ -129,17 +131,6 @@ desconto em um produto C.
 Produtos A com margem abaixo da média merecem revisão de preço —
 eles representam grande volume de vendas, então uma margem melhor
 tem impacto significativo no resultado.
-
----
-
-## Filtrando por categoria
-
-Use o filtro de categoria para analisar a curva ABC dentro de uma linha
-específica de produtos. Por exemplo: quais baterias são A, B e C?
-Quais óleos têm maior giro?
-
-Essa visão setorizada é mais acionável do que ver todos os produtos
-juntos — facilita decisões de compra e mix por categoria.
 
 ---
 

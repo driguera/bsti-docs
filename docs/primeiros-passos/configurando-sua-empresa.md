@@ -5,103 +5,86 @@ sidebar_position: 2
 
 # Configurando sua empresa
 
-Antes de registrar sua primeira venda ou cadastrar produtos, você precisa
-configurar as informações da sua empresa no sistema. Essa etapa leva menos de
-5 minutos e só precisa ser feita uma vez.
+Antes da primeira venda, confira os dados da sua empresa e ajuste os
+parâmetros principais. Leva poucos minutos e é feito uma vez só. Essas
+telas ficam no menu **Admin**, que aparece para quem tem o papel
+**Administrador**.
 
 ---
 
-## Onde fica a configuração
+## 1. Dados da empresa
 
-No menu superior, clique em **Admin** e depois em **Minha Empresa**.
-
-Você verá um formulário com as informações da sua empresa. Preencha com calma
-— essas informações aparecem nos documentos gerados pelo sistema, como
-orçamentos e recibos.
-
----
-
-## O que preencher
-
-### Dados principais
+1. No menu, clique em **Admin → Minha Empresa**
+2. Clique em **✎ Editar Dados da Empresa**
+3. Preencha e clique em **Salvar**
 
 | Campo | O que colocar | Obrigatório |
 |---|---|---|
-| **Nome da empresa** | O nome do seu negócio como aparece para os clientes | ✅ Sim |
-| **CPF / CNPJ** | Seu CPF (MEI pessoa física) ou CNPJ | ✅ Sim |
-| **Telefone** | Número com DDD | Recomendado |
-| **E-mail** | E-mail de contato do negócio | Recomendado |
+| **Nome da Empresa** | O nome do seu negócio como os clientes conhecem | ✅ Sim |
+| **CPF / CNPJ** | Seu CPF ou o CNPJ da empresa | ✅ Sim |
+| **Telefone** e **E-mail** | Contato do negócio | Recomendado |
+| **Endereço** | CEP, rua, número, complemento, bairro, cidade e estado | Recomendado |
 
-### Endereço
-
-Preencha o CEP e o sistema busca o endereço automaticamente. Confirme e
-ajuste o número e complemento se necessário.
+O nome da empresa aparece no cupom, no orçamento impresso e na mensagem
+do WhatsApp.
 
 ---
 
-## Parâmetros do sistema
+## 2. Parâmetros
 
-Além dos dados cadastrais, existe uma seção de **parâmetros** que controla
-como o sistema se comporta no dia a dia. Configure esses dois antes de
-começar:
+No menu, clique em **Admin → Parâmetros**. Configure pelo menos:
 
-### Cliente consumidor (para o PDV)
+### Cliente consumidor
 
-Quando você faz uma venda rápida no balcão sem identificar o cliente, o
-sistema precisa saber para quem registrar essa venda. O **cliente consumidor**
-é um cadastro genérico para esse tipo de situação.
+É o cliente das vendas de balcão, quando o comprador não se identifica.
 
-Para configurar:
-1. Primeiro, crie um cliente com o nome **"Consumidor Final"** na tela de
-   Cadastros → Clientes
-2. Volte em Admin → Minha Empresa → Parâmetros
-3. Selecione esse cliente no campo **Cliente Consumidor Padrão**
+1. Em **Cadastros → Pessoas**, cadastre um cliente chamado, por exemplo,
+   **Consumidor Final**, com o tipo **Cliente**
+2. Em **Admin → Parâmetros**, escolha esse cliente em **Cliente Consumidor
+   (venda balcão)**
+3. Salve
 
-A partir daí, toda venda no PDV já virá com esse cliente pré-selecionado.
+Sem esse parâmetro, a venda sem cliente identificado não finaliza.
 
 ### Estoque negativo
 
-Defina se o sistema permite finalizar uma venda quando o estoque do produto
-está zerado:
+- **SIM:** deixa vender mesmo com saldo zerado. Bom enquanto você ainda
+  está lançando o estoque
+- **NÃO:** bloqueia a venda quando o item ficaria negativo. Use quando o
+  estoque estiver em dia
 
-- **Permitir:** útil se você ainda não finalizou o cadastro de todo o estoque
-- **Não permitir:** recomendado quando o estoque está atualizado, evita
-  inconsistências
+### PIX
 
----
+Se você recebe por PIX, preencha **Chave PIX**, **Nome do recebedor** e
+**Cidade**. É o que gera o QR Code no PDV.
 
-## Adicionando outros usuários
-
-Se você tem colaboradores que precisam acessar o sistema, vá em
-**Admin → Usuários**. Você pode convidar pessoas pelo e-mail e definir o
-nível de acesso de cada uma.
-
-:::tip Dica
-
-Crie os usuários antes de começar a operar. Assim cada movimentação fica
-registrada com o nome de quem realizou.
-
-:::
+Veja todos os parâmetros em
+[Parâmetros do sistema](../configuracoes/parametros-do-sistema).
 
 ---
 
-## Salvando as configurações
+## 3. Contas bancárias
 
-Após preencher tudo, clique em **Salvar**. O sistema confirma com uma
-mensagem de sucesso.
+Se você recebe ou paga por PIX, cartão ou cheque, cadastre as contas em
+**Financeiro → Contas Bancárias**. Na venda, o sistema pede a conta de
+destino desses pagamentos. Veja [Contas bancárias](../financeiro/contas-bancarias).
+
+---
+
+## 4. Sua equipe
+
+Se outras pessoas vão usar o sistema, adicione cada uma em **Admin →
+Minha Empresa → + Adicionar Membro**, com o próprio e-mail. Assim cada
+venda e cada ajuste ficam registrados com o nome de quem fez. Veja
+[Usuários e permissões](../configuracoes/usuarios-e-permissoes).
+
+---
 
 :::info Posso alterar depois?
-
-Sim. Você pode voltar em Admin → Minha Empresa e atualizar qualquer
-informação a qualquer momento.
-
+Sim. Dados da empresa e parâmetros podem ser alterados a qualquer
+momento.
 :::
 
----
-
 ## Próximo passo
-
-Com a empresa configurada, é hora de cadastrar seus produtos. Sem produtos
-no sistema, não é possível registrar vendas.
 
 ➡️ [Seu primeiro produto](./seu-primeiro-produto)

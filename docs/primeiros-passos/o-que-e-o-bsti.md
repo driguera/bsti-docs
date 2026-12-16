@@ -30,6 +30,20 @@ organização, mas não quer lidar com sistemas complexos ou caros.
 
 | Módulo | O que faz |
 |---|---|
+| **PDV** | Venda rápida no balcão, com várias formas de pagamento, QR Code PIX, cupom e envio pelo WhatsApp |
+| **Vendas** | Pedidos mais detalhados, rascunhos, cancelamento e histórico de vendas |
+| **Orçamentos** | Propostas para o cliente, impressas ou por e-mail, convertidas em venda sem redigitar |
+| **Devoluções** | Devolução total ou parcial, com reembolso em dinheiro, banco, crédito na loja ou estorno de parcelas |
+| **Compras** | Entrada de mercadoria, que soma no estoque e lança o pagamento |
+| **Estoque** | Saldo atualizado a cada venda, compra e devolução, ajuste manual e alerta de estoque mínimo |
+| **Contas a Receber** e **Contas a Pagar** | O que os clientes te devem e o que você deve, com baixa no caixa ou no banco |
+| **Caixa** e **Extrato Bancário** | O dinheiro que entrou e saiu, em espécie e em cada conta |
+| **Relatórios** | Vendas, Compras, DRE Gerencial, Curva ABC, Fidelidade, Estoque, Inadimplência e Fluxo de Caixa |
+| **Tabelas de Preço** | Preços diferentes por cliente |
+| **Programa de Fidelidade** | Pontos por compra, usados como desconto |
+| **Cadastros** | Pessoas (clientes e fornecedores), itens, categorias, NCM e mais |
+
+---|---|
 | **PDV** | Registra vendas rapidamente, aceita múltiplas formas de pagamento e gera QR Code PIX |
 | **Vendas** | Controla pedidos, parcelas e histórico completo de vendas |
 | **Orçamentos** | Cria cotações formais e converte em venda com um clique |
@@ -70,13 +84,13 @@ computador, sem precisar instalar nada. Seus dados ficam salvos na nuvem com
 segurança.
 
 Cada empresa tem acesso exclusivo às suas próprias informações. Se você tiver
-colaboradores, pode criar acessos adicionais com permissões controladas.
+colaboradores, cada um pode ter o próprio acesso.
 
 ---
 
 ## Pronto para começar?
 
-O próximo passo é configurar as informações da sua empresa. Isso leva menos de
-5 minutos e é necessário antes de usar qualquer outro módulo.
+O próximo passo é configurar as informações da sua empresa. Isso leva poucos
+minutos.
 
 ➡️ [Configurando sua empresa](./configurando-sua-empresa)

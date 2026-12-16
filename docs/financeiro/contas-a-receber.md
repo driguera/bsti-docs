@@ -5,194 +5,149 @@ sidebar_position: 1
 
 # Contas a receber
 
-O módulo de contas a receber centraliza tudo que seus clientes te devem —
-parcelas de vendas a prazo, cobranças avulsas e qualquer valor pendente de
-recebimento. Com ele você sabe exatamente quanto está a receber, de quem e
-quando vence.
+Contas a Receber reúne tudo o que seus clientes te devem: as parcelas das
+vendas a prazo e as cobranças avulsas. Aqui você vê quanto tem a receber,
+de quem e quando vence, e registra cada recebimento.
 
 ---
 
-## Acessando as contas a receber
+## Acessando
 
-No menu superior, clique em **Financeiro** e depois em **Contas a Receber**.
+No menu, clique em **Financeiro → Contas a Receber**.
 
 ---
 
-## Como as contas a receber são geradas
+## De onde vêm os títulos
 
-**Automaticamente — via venda a prazo**
-Ao finalizar uma venda com forma de pagamento **A Prazo**, o sistema gera
-automaticamente uma conta a receber para cada parcela definida. Você não
-precisa criar nada manualmente.
+**Automaticamente, pela venda a prazo.** Ao finalizar uma venda com a
+forma **A Prazo** (no PDV, na Nova Venda ou na conversão de orçamento), o
+sistema cria um título para cada parcela, com a descrição
+**"Pedido #N - Parcela i/n"**. Veja [Vendas parceladas](../pdv-e-vendas/vendas-parceladas).
 
-**Manualmente — lançamento avulso**
-Para cobranças que não vieram de uma venda no sistema — prestação de
-serviço, acerto de diferença, adiantamento — você pode criar uma conta
-a receber manualmente clicando em **+ Nova Conta a Receber**.
+**À mão, pelo lançamento manual.** Para cobranças que não vieram de uma
+venda no sistema, clique em **+ Lançamento Manual**.
 
 ---
 
 ## Entendendo a lista
 
-A lista exibe todas as contas com as seguintes informações:
-
 | Coluna | O que mostra |
 |---|---|
-| **Cliente** | Quem deve o valor |
-| **Descrição** | Origem da cobrança (ex: "Venda #42 — Parcela 1/3") |
 | **Vencimento** | Data em que o valor deve ser recebido |
-| **Valor** | Valor da parcela ou cobrança |
-| **Status** | Em aberto, Pago, Vencido ou Cancelado |
+| **Cliente** | Quem deve |
+| **Descrição** | Origem da cobrança |
+| **Parcela** | Número da parcela, como 2/3 |
+| **Valor** | Valor do título |
+| **Status** | Situação do título |
+| **Pagamento** | Data em que foi recebido |
 
----
+| Status | Significado |
+|---|---|
+| **Em Aberto** | Ainda não recebido e dentro do prazo |
+| **Vencido** | Não recebido e com o vencimento já passado |
+| **Pago** | Recebimento registrado (baixa feita) |
+| **Cancelado** | Título cancelado, à mão ou pelo cancelamento da venda |
 
-## Status das contas
+### Filtros
 
-**Em aberto**
-A conta ainda não venceu e não foi paga. Situação normal para cobranças
-dentro do prazo.
-
-**Vencido**
-A data de vencimento passou e o valor ainda não foi recebido. Exibido
-em destaque para facilitar a identificação de inadimplência.
-
-**Pago**
-O recebimento foi confirmado e a baixa foi registrada no sistema.
-
-**Cancelado**
-A cobrança foi cancelada — geralmente porque a venda de origem foi
-cancelada.
-
----
-
-## Filtrando as contas
-
-Use os filtros para encontrar o que precisa rapidamente:
-
-- **Por cliente:** veja tudo que um cliente específico deve
-- **Por período de vencimento:** filtre o que vence esta semana, este mês
-- **Por status:** foque nas vencidas para priorizar a cobrança
-- **Por valor:** localize cobranças de determinado intervalo de valor
+- **Buscar por cliente**
+- **Status:** Em aberto, Vencido, Pago ou Cancelado
+- **Vencimento de / até:** intervalo de datas de vencimento
 
 ---
 
 ## Registrando um recebimento (dar baixa)
 
-Quando o cliente pagar uma parcela:
+Quando o cliente pagar:
 
-1. Localize a conta na lista
-2. Clique em **Dar Baixa**
-3. Confirme a **data do recebimento** (padrão: data atual)
-4. Confirme o **valor recebido** (padrão: valor da parcela)
-5. Clique em **Confirmar**
+1. Na linha do título, clique em **Dar Baixa**
+2. Confira a **Data de Pagamento** (vem com a data de hoje)
+3. Escolha o **Tipo de Baixa**:
+   - **Dinheiro:** o valor entra no **Caixa**
+   - **Banco** ou **Cartão:** escolha a **Conta** bancária onde o valor
+     caiu
+4. Clique em **Confirmar Baixa**
 
-O sistema atualiza o status para **Pago** e lança automaticamente uma
-entrada no **Caixa** do dia correspondente à data do recebimento.
+O título passa a **Pago** e o valor é lançado no Caixa ou no Extrato
+Bancário da conta escolhida, na data do pagamento.
 
-:::tip Recebeu valor diferente do cobrado?
-
-Se o cliente pagou a menos (desconto concedido) ou a mais (pagamento
-arredondado), ajuste o campo **Valor Recebido** na tela de baixa.
-O sistema registra o valor real recebido — a diferença não é controlada
-automaticamente, então anote nas observações se necessário.
-
+:::info A baixa é sempre do valor total do título
+Não há campo para informar outro valor nem baixa parcial. Se o cliente
+pagou só uma parte, combine com ele e registre a baixa quando o valor
+completo for pago.
 :::
 
 ---
 
-## Recebendo via PIX
+## Cobrando por PIX
 
-Para cobrar uma parcela via PIX:
+1. Na linha do título, clique em **PIX**
+2. O sistema gera o QR Code com o valor do título
+3. Mostre na tela ou envie para o cliente
+4. Confira o recebimento no aplicativo do seu banco
+5. Dê a baixa com o tipo **Banco**, escolhendo a conta que recebeu
 
-1. Localize a conta a receber na lista
-2. Clique no ícone **PIX** na linha da conta
-3. Um QR Code com o valor exato da parcela é gerado
-4. Compartilhe com o cliente (mostrar na tela, foto ou WhatsApp)
-5. Verifique o recebimento no seu banco
-6. Dê a baixa normalmente
-
----
-
-## Criando uma conta a receber manualmente
-
-Para cobranças avulsas que não vieram de uma venda:
-
-1. Clique em **+ Nova Conta a Receber**
-2. Selecione o **cliente**
-3. Informe a **descrição** da cobrança
-4. Informe o **valor** e a **data de vencimento**
-5. Clique em **Salvar**
-
-A conta aparece na lista e pode ser baixada normalmente quando o
-pagamento for recebido.
+Para o botão funcionar, a chave PIX precisa estar em **Admin →
+Parâmetros**. Veja [Pagamento com PIX](../pdv-e-vendas/pagamento-com-pix).
 
 ---
 
-## Identificando inadimplentes
+## Criando um lançamento manual
 
-Duas formas rápidas de identificar clientes com pagamentos em atraso:
-
-**Na lista de Contas a Receber**
-Filtre por status **Vencido** — todas as cobranças em atraso aparecem
-listadas com destaque.
-
-**Na lista de Clientes**
-O badge **CR aberto** aparece ao lado do nome de qualquer cliente que
-tenha contas a receber em aberto — vencidas ou não. Isso permite verificar
-a situação do cliente antes de fazer uma nova venda a prazo.
+1. Clique em **+ Lançamento Manual**
+2. Escolha o **Cliente**
+3. Informe a **Descrição** (ex: "Serviço avulso")
+4. Informe o **Valor** e o **Vencimento**
+5. Se for uma de várias parcelas, preencha **Parcela Nº** e **Total de
+   Parcelas**
+6. Clique em **Salvar**
 
 ---
 
-## Cancelando uma conta a receber
+## Identificando quem está devendo
 
-Se uma cobrança foi criada por engano ou a situação foi resolvida fora
-do sistema:
+- **Em Contas a Receber:** filtre por **Vencido**
+- **Em Cadastros → Pessoas:** o selo **CR aberto** aparece no cliente que
+  tem títulos em aberto
+- **Na Nova Venda e no orçamento:** ao escolher um cliente com títulos em
+  aberto, aparece o aviso **"Este cliente possui N título(s) em aberto. A
+  venda pode prosseguir normalmente."**
+- **No relatório de Inadimplência:** lista os títulos em aberto e
+  vencidos, ordenados por atraso. Para abrir, entre em qualquer relatório
+  pelo menu **Relatórios**, clique em **← Voltar** e escolha
+  **Inadimplência**
 
-1. Localize a conta na lista
-2. Clique em **Cancelar**
-3. Confirme a ação
+---
 
-:::warning Contas geradas por venda
+## Cancelando um título
 
-Contas a receber geradas automaticamente por uma venda só devem ser
-canceladas se a venda for cancelada. Cancelar a conta manualmente sem
-cancelar a venda gera inconsistência no histórico financeiro.
+Na linha do título em aberto, clique em **Cancelar** e confirme em
+**Cancelar Título**.
 
+:::warning Título de venda
+Não cancele à mão o título de uma venda a prazo. Se a venda não vale
+mais, cancele a venda em **Vendas**: o sistema cancela os títulos em
+aberto junto. Se o cliente devolveu mercadoria, use **Devoluções** com a
+forma **Estorno de CR**. Veja
+[Formas de ressarcimento](../trocas-e-devolucoes/formas-de-ressarcimento).
 :::
 
----
-
-## Impacto no financeiro
-
-Cada baixa registrada gera automaticamente:
-
-- Uma **entrada no Caixa** na data do recebimento
-- Atualização do saldo do caixa em tempo real
-- Registro no histórico financeiro do cliente
-
-O DRE Gerencial e o relatório de Fluxo de Caixa refletem os recebimentos
-conforme as baixas são lançadas.
+Um título já **Pago** não pode ser cancelado nem ter a baixa desfeita.
 
 ---
 
 ## Boas práticas
 
-**Dê baixa no mesmo dia do recebimento.** O caixa do sistema deve refletir
-o caixa real. Acúmulo de baixas retroativas dificulta a conciliação e
-distorce os relatórios do período.
+**Dê baixa no dia em que recebeu, com o tipo certo.** Assim o Caixa e o
+Extrato Bancário batem com a realidade.
 
-**Use o filtro de vencidas toda semana.** Reserve um momento semanal para
-revisar as contas vencidas e tomar ação — cobrar, negociar ou cancelar.
-Deixar acumular dificulta a cobrança e distorce a visão financeira.
+**Olhe os vencidos toda semana.** Cobrança cedo é cobrança mais fácil.
 
-**Registre cobranças avulsas no sistema.** Qualquer valor recebido de
-clientes — mesmo fora de uma venda formal — deve ser registrado para
-manter o histórico completo e o caixa correto.
+**Registre as cobranças avulsas.** Mesmo o que não veio de uma venda no
+sistema deve entrar aqui, para o histórico ficar completo.
 
 ---
 
 ## Próximo passo
-
-Com o controle do que entra, o próximo passo é controlar o que sai.
 
 ➡️ [Contas a pagar](./contas-a-pagar)

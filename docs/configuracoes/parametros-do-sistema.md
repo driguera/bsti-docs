@@ -5,151 +5,99 @@ sidebar_position: 2
 
 # Parâmetros do sistema
 
-Os parâmetros controlam como o BSTI se comporta no dia a dia da sua
-empresa. São configurações que definem regras de negócio — como o sistema
-lida com estoque, qual cliente usar nas vendas balcão e outras preferências
-operacionais. A maioria é configurada uma vez e raramente precisa ser
-alterada.
+Os parâmetros definem regras que valem para toda a empresa: o cliente de
+balcão, o estoque negativo, a leitura de código de barras, o PIX e o
+programa de fidelidade. A maioria é configurada uma vez e quase não muda.
 
 ---
 
 ## Acessando os parâmetros
 
-No menu superior, clique em **Admin** e depois em **Minha Empresa**.
-Os parâmetros ficam na seção inferior da mesma tela de configuração
-da empresa.
+No menu, clique em **Admin → Parâmetros**. O menu **Admin** só aparece
+para usuários com o papel **Administrador**.
+
+Depois de alterar, clique em **Salvar**. Aparece **"Parâmetros salvos!"** e
+as próximas operações já usam a nova configuração, para todos os
+usuários.
 
 ---
 
-## Parâmetros disponíveis
+## Cliente Consumidor (venda balcão)
 
-### Cliente Consumidor Padrão
+É o cliente usado nas vendas de balcão, quando o comprador não se
+identifica.
 
-Define qual cliente é selecionado automaticamente no PDV para vendas
-rápidas no balcão onde o comprador não é identificado.
+1. Cadastre um cliente chamado, por exemplo, **Consumidor Final**, em
+   **Cadastros → Pessoas**, com o tipo **Cliente**
+2. Em **Admin → Parâmetros**, escolha esse cliente no campo **Cliente
+   Consumidor (venda balcão)**
+3. Salve
 
-**Como configurar:**
-1. Primeiro, crie um cliente com o nome "Consumidor Final" em
-   **Cadastros → Clientes**
-2. Volte em **Admin → Minha Empresa**
-3. No campo **Cliente Consumidor Padrão**, selecione o cliente criado
-4. Salve
-
-Com esse parâmetro configurado, toda venda no PDV já começa com esse
-cliente pré-selecionado — agilizando o atendimento no balcão.
-
-:::tip Por que isso é necessário?
-
-No BSTI, toda venda precisa ter um cliente vinculado. Para vendas
-anônimas (consumidor de balcão sem identificação), o "Consumidor Final"
-é o cliente genérico que representa essas compras. Sem esse parâmetro
-configurado, você precisa selecionar o cliente manualmente em cada venda.
-
+:::warning Sem esse parâmetro, a venda de balcão não finaliza
+Enquanto o campo estiver como **— não configurado —**, o sistema impede
+finalizar vendas sem cliente identificado.
 :::
 
+A venda para o cliente consumidor não gera pontos de fidelidade.
+
 ---
 
-### Permite Estoque Negativo
+## Permite Estoque Negativo
 
-Define se o sistema permite finalizar uma venda quando o estoque do
-produto está zerado.
-
-**Permite (ativado):**
-A venda é finalizada normalmente mesmo sem estoque disponível. O saldo
-do produto fica negativo no sistema. Use essa configuração enquanto
-estiver fazendo a implantação e o estoque ainda não está totalmente
-cadastrado.
-
-**Não Permite (desativado):**
-O sistema bloqueia a finalização da venda se qualquer produto estiver
-sem estoque. Uma mensagem de alerta indica qual produto está zerado.
-Use essa configuração quando o estoque estiver atualizado e você quiser
-usar o sistema como controle real de disponibilidade.
+- **SIM:** a venda é finalizada mesmo que o item fique com saldo negativo
+- **NÃO:** a finalização é bloqueada quando algum item ficaria negativo
 
 :::tip Recomendação
-
-Configure como **Permite** durante os primeiros dias de uso enquanto
-cadastra o estoque. Assim que todos os produtos estiverem com os
-saldos corretos, mude para **Não Permite**.
-
+Deixe em **SIM** nos primeiros dias, enquanto lança o estoque inicial.
+Quando os saldos estiverem certos, mude para **NÃO**.
 :::
 
----
-
-### Chave PIX
-
-A chave PIX da sua empresa usada para gerar QR Codes nas vendas e
-cobranças. Pode ser:
-
-- CPF (para MEI pessoa física)
-- CNPJ
-- E-mail
-- Telefone com DDD (ex: +5511999999999)
-- Chave aleatória
-
-Informe exatamente como está cadastrada no seu banco. Com a chave
-correta, o QR Code gerado direciona o pagamento para a conta certa.
+Veja [Acompanhando o estoque](../estoque-e-compras/acompanhando-o-estoque).
 
 ---
 
-## Salvando as alterações
+## Usar leitura de código de barras (GTIN) no PDV
 
-Após modificar qualquer parâmetro, clique em **Salvar**. As alterações
-têm efeito imediato — a próxima venda ou operação já usará as novas
-configurações.
-
----
-
-## Parâmetros e múltiplos usuários
-
-Os parâmetros são configurações da **empresa** — valem para todos os
-usuários. Alterar um parâmetro afeta o comportamento do sistema para
-toda a equipe, não apenas para o usuário que fez a alteração.
-
-Por isso, apenas usuários com papel de **Administrador** têm acesso
-à tela de parâmetros.
+Ligado, o PDV mostra o botão **📷 GTIN**, que ativa o modo de leitura por
+código de barras. Use se você tem leitor de código de barras ou cadastra o
+GTIN dos itens.
 
 ---
 
-## Revisando os parâmetros
+## PIX
 
-Recomendamos revisar os parâmetros:
+| Campo | Como preencher |
+|---|---|
+| **Chave PIX** * | CPF, CNPJ, e-mail, telefone (no formato +5511...) ou chave aleatória, exatamente como está no seu banco |
+| **Nome do recebedor** | Se ficar vazio, usa o nome da empresa. Escreva sem acentos |
+| **Cidade** | Aparece no QR Code. Escreva sem acentos |
 
-**Na implantação:** configure todos os parâmetros antes de começar a
-operar. Uma configuração errada desde o início gera inconsistências
-difíceis de corrigir depois.
-
-**Quando o negócio mudar:** mudança de banco (nova chave PIX), contratação
-de funcionários (revisar permissões), estabilização do estoque (desativar
-estoque negativo) — qualquer mudança operacional pode exigir revisão
-dos parâmetros.
+Essa chave é a usada para gerar o QR Code no PDV e em Contas a Receber.
+Veja [Pagamento com PIX](../pdv-e-vendas/pagamento-com-pix).
 
 ---
 
-## Checklist de configuração inicial
+## Programa de Fidelidade
 
-Antes de começar a operar, confirme que estes itens estão configurados:
+Com **Ativo: SIM**, aparecem os campos **Nome do programa**, **Pontos por
+R$ 1,00 gasto**, **R$ de desconto por ponto**, **Mínimo para resgatar
+(pontos)** e **Pontos expiram após (dias sem movimentação)**.
 
-- [ ] Nome da empresa preenchido
-- [ ] CPF/CNPJ informado
-- [ ] Chave PIX cadastrada
-- [ ] Cliente consumidor padrão criado e selecionado
-- [ ] Política de estoque negativo definida
-- [ ] Pelo menos um usuário operador criado (se tiver equipe)
-
-Com esses itens configurados, o sistema está pronto para o dia a dia.
+Veja como funciona em
+[Programa de Fidelidade](../programa-de-fidelidade/programa-de-fidelidade.md).
 
 ---
 
-## Parabéns — a Central de Ajuda está completa
+## Checklist de implantação
 
-Você chegou ao final da documentação do BSTI. Todas as seções foram
-cobertas — do primeiro acesso aos relatórios mais avançados.
+Antes de começar a vender, confira:
 
-**Lembre-se:** a documentação é um recurso vivo. Sempre que uma nova
-funcionalidade for adicionada ao sistema, um artigo correspondente
-será publicado aqui.
+- [ ] Dados da empresa preenchidos em **Admin → Minha Empresa**
+- [ ] Cliente consumidor cadastrado e escolhido nos parâmetros
+- [ ] Estoque negativo definido
+- [ ] Chave PIX, nome do recebedor e cidade preenchidos
+- [ ] Contas bancárias cadastradas em **Financeiro → Contas Bancárias**
+- [ ] Membros da equipe adicionados, se houver (veja
+      [Usuários e permissões](./usuarios-e-permissoes))
 
-Se tiver dúvidas que não encontrou na documentação, entre em contato
-com o suporte pelo e-mail ou WhatsApp disponível em
-[blacksheepti.com.br](https://blacksheepti.com.br).
+Com isso, o sistema está pronto para o dia a dia.
