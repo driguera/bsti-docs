@@ -22,6 +22,9 @@ uma etiqueta amarela com o mínimo, por exemplo **Mín: 10**.
 Marque **Abaixo do mínimo** na barra de filtros para ver só os itens que
 precisam de reposição. O número ao lado da opção diz quantos são.
 
+Para ver de onde veio o saldo de um item, clique em **Histórico** na linha
+dele. Veja [Histórico de estoque](./historico-de-estoque).
+
 ### No Dashboard
 
 Quando há itens abaixo do mínimo, o Dashboard mostra um aviso com a
@@ -50,6 +53,7 @@ Para abrir: no menu **Relatórios**, entre em qualquer relatório, clique em
 | Compra finalizada | **Soma** a quantidade comprada |
 | Cancelamento de compra | **Retira** o que a compra tinha somado |
 | Devolução de cliente | **Devolve** ao estoque os itens devolvidos |
+| Cancelamento de devolução | **Retira** de novo os itens que a devolução tinha devolvido |
 | Ajuste manual | **Soma ou retira**, conforme o tipo escolhido |
 
 Serviços não têm estoque. Itens com unidade fracionável (kg, metro,
@@ -62,9 +66,8 @@ quando ela é **finalizada**.
 
 :::info Cada movimento fica registrado
 O sistema grava cada entrada e saída de estoque (venda, compra,
-cancelamento, devolução e ajuste), com o saldo antes e depois. Ainda não
-há uma tela para consultar esse histórico. Ela está prevista e este artigo
-será atualizado quando chegar.
+cancelamento, devolução e ajuste), com o saldo antes e depois. Para
+consultar, veja o [Histórico de estoque](./historico-de-estoque) do item.
 :::
 
 ---

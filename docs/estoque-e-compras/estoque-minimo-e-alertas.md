@@ -1,6 +1,6 @@
 ---
 title: "Estoque mínimo e alertas"
-sidebar_position: 4
+sidebar_position: 5
 ---
 
 # Estoque mínimo e alertas

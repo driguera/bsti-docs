@@ -121,15 +121,24 @@ Parâmetros**. Veja [Pagamento com PIX](../pdv-e-vendas/pagamento-com-pix).
 
 ## Cancelando um título
 
+O botão **Cancelar** só aparece nos títulos de **lançamento manual**.
 Na linha do título em aberto, clique em **Cancelar** e confirme em
 **Cancelar Título**.
 
-:::warning Título de venda
-Não cancele à mão o título de uma venda a prazo. Se a venda não vale
-mais, cancele a venda em **Vendas**: o sistema cancela os títulos em
-aberto junto. Se o cliente devolveu mercadoria, use **Devoluções** com a
-forma **Estorno de CR**. Veja
-[Formas de ressarcimento](../trocas-e-devolucoes/formas-de-ressarcimento).
+:::info Parcela de venda
+A parcela de uma venda a prazo não tem o botão **Cancelar**. No lugar dele
+aparece o link **Venda #N**, que abre a venda. A parcela só muda de três
+jeitos:
+
+- **Dar Baixa**, quando o cliente paga;
+- **cancelando a venda** em **Vendas**: as parcelas em aberto são
+  canceladas junto;
+- **registrando uma devolução** da venda: o valor devolvido abate as
+  parcelas em aberto, da última para a primeira (cancela ou reduz o
+  valor). Veja
+  [Como fazer uma devolução](../trocas-e-devolucoes/como-fazer-uma-devolucao).
+
+Assim a parcela nunca fica diferente da venda que a gerou.
 :::
 
 Um título já **Pago** não pode ser cancelado nem ter a baixa desfeita.

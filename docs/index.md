@@ -45,6 +45,7 @@ Se você acabou de assinar o BSTI, siga a sequência abaixo. Leva menos de
 
 ### Gerenciar o estoque
 - [Ver o estoque atual](./estoque-e-compras/acompanhando-o-estoque)
+- [Ver o histórico de entradas e saídas de um item](./estoque-e-compras/historico-de-estoque)
 - [Registrar entrada de mercadoria](./estoque-e-compras/pedidos-de-compra)
 - [Corrigir uma diferença de estoque](./estoque-e-compras/ajuste-manual)
 - [Configurar alertas de estoque mínimo](./estoque-e-compras/estoque-minimo-e-alertas)
@@ -70,7 +71,7 @@ Se você acabou de assinar o BSTI, siga a sequência abaixo. Leva menos de
 | [Cadastros](./cadastros/produtos-e-servicos) | Itens, clientes, fornecedores, categorias e busca de pessoas |
 | [PDV e Vendas](./pdv-e-vendas/fazendo-uma-venda) | Vendas, busca de itens, pagamentos, orçamentos e cupom |
 | [Financeiro](./financeiro/contas-a-receber) | Contas a receber, a pagar, caixa e bancos |
-| [Estoque e Compras](./estoque-e-compras/acompanhando-o-estoque) | Controle de estoque e pedidos de compra |
+| [Estoque e Compras](./estoque-e-compras/acompanhando-o-estoque) | Controle de estoque, histórico por item e pedidos de compra |
 | [Tabelas de Preço](./tabelas-de-preco/criando-tabelas) | Preços diferenciados por cliente |
 | [Relatórios](./relatorios/dre-gerencial) | DRE, Curva ABC e Fidelidade |
 | [Programa de Fidelidade](./programa-de-fidelidade/programa-de-fidelidade.md) | Acúmulo e resgate de pontos |

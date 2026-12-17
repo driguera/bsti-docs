@@ -15,10 +15,19 @@ e nada sai do seu caixa.
 ## Como o crédito é gerado
 
 Ao salvar uma devolução com a forma de reembolso **Crédito na Loja**, o
-**Total da Devolução** é somado ao saldo de crédito do cliente.
+valor reembolsado é somado ao saldo de crédito do cliente.
 
-Exemplo: o cliente devolveu R$ 80,00 em produtos. O saldo de crédito dele
-passa a ter R$ 80,00 a mais.
+Exemplo: o cliente devolveu R$ 80,00 em produtos de uma venda à vista. O
+saldo de crédito dele passa a ter R$ 80,00 a mais.
+
+Se a venda foi a prazo e ainda tem parcelas em aberto, a devolução abate
+essas parcelas primeiro, e só o que sobrar vira crédito.
+
+:::warning Cliente consumidor não recebe crédito
+O **cliente consumidor** (de balcão) não pode receber crédito na loja: o
+saldo ficaria disponível para qualquer pessoa no balcão. Para dar crédito,
+a devolução precisa ser de um cliente identificado.
+:::
 
 Veja [Como fazer uma devolução](./como-fazer-uma-devolucao).
 
@@ -72,6 +81,12 @@ para a próxima compra. O crédito não expira.
 
 Se você cancelar uma venda em que o cliente usou crédito na loja, o valor
 usado volta para o saldo dele.
+
+## Cancelamento da devolução que gerou o crédito
+
+Se você cancelar uma devolução reembolsada em crédito na loja, o crédito
+que ela gerou sai do saldo do cliente. Se ele já usou esse crédito, no
+todo ou em parte, o sistema **não deixa cancelar** a devolução.
 
 ---
 

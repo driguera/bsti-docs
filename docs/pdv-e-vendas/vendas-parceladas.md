@@ -106,5 +106,9 @@ você.
   aberto são canceladas e os itens voltam ao estoque. Veja em
   [Fazendo uma venda](./fazendo-uma-venda).
 - **Alguma parcela já paga:** o sistema não deixa cancelar. Use a
-  [Devolução](../trocas-e-devolucoes/como-fazer-uma-devolucao). Nela, a
-  forma **Estorno de CR** cancela as parcelas que ainda estão em aberto.
+  [Devolução](../trocas-e-devolucoes/como-fazer-uma-devolucao). Nela, o
+  valor devolvido abate primeiro as parcelas em aberto (da última para a
+  primeira), e só o que passar da dívida é devolvido ao cliente.
+
+A parcela de venda não pode ser cancelada direto em **Contas a
+Receber**: use um dos caminhos acima.
